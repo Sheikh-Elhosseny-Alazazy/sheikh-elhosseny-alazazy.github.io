@@ -289,6 +289,7 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
 .foot-brand b{font-family:'Amiri',serif;font-size:18px}
 .foot-links{display:flex;gap:22px}
 .foot-links a:hover{color:var(--gold-soft)}
+.foot-dev{text-align:center;font-size:13px;opacity:.75;margin-top:10px}
 
 /* ---------- player ---------- */
 .player{
@@ -678,6 +679,7 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
       <a href="#contact">تواصل</a>
     </div>
     <div>© ٢٠٢٦ — جميع التسجيلات بصوت الشيخ الحسيني العزازي. جميع الحقوق محفوظة.</div>
+    <div class="foot-dev">تطوير فارس الحسيني العزازي</div>
   </div>
 </footer>
 
@@ -868,7 +870,9 @@ qEl.addEventListener('input', () => {
     (f === 'all' || s.type === f) &&
     (!q || norm(s.name).includes(q) || norm('سورة ' + s.name).includes(q) || String(s.n) === q)
   );
-  /* ---------- share ---------- */
+  render();
+});
+/* ---------- share ---------- */
 const shareBtn = document.getElementById('shareBtn');
 const toastEl = document.getElementById('toast');
 let toastTimer = null;
@@ -950,8 +954,6 @@ document.querySelectorAll('.share-item').forEach(btn => btn.addEventListener('cl
   }
 }));
 
-render();
-});
 document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
   document.querySelectorAll('.chip').forEach(x => x.classList.remove('active'));
   c.classList.add('active');
