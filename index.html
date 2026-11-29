@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الشيخ الحسيني العزازي | المصحف المرتل برواية حفص عن عاصم</title>
+<meta name="description" content="الموقع الرسمي للشيخ الحسيني السيد علي عبد الغني العزازي، قارئ القرآن الكريم ومجاز بالقراءات العشر. استمع إلى المصحف المرتل كاملًا برواية حفص عن عاصم.">
+<meta name="theme-color" content="#08281e">
+<meta property="og:title" content="الشيخ الحسيني العزازي | المصحف المرتل">
+<meta property="og:description" content="استمع إلى المصحف المرتل كاملًا بصوت الشيخ الحسيني العزازي برواية حفص عن عاصم.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --green-950:#061f17;
+  --green-900:#08281e;
+  --green-800:#0b3527;
+  --green-700:#104633;
+  --green-600:#155a41;
+  --gold:#c9a227;
+  --gold-soft:#e2c477;
+  --gold-dim:rgba(201,162,39,.35);
+  --cream:#faf6ec;
+  --cream-2:#f3ecdb;
+  --ink:#16231d;
+  --muted:#6d7d74;
+  --radius:18px;
+  --shadow:0 18px 40px -22px rgba(6,31,23,.55);
+  --max:1180px;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;
+  padding-bottom:0;
+}
+h1,h2,h3,.serif{font-family:'Amiri',serif;font-weight:700;line-height:1.35;margin:0}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.gold{color:var(--gold)}
+::selection{background:rgba(201,162,39,.28)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:fixed;inset:0 0 auto 0;z-index:60;height:76px;
+  display:flex;align-items:center;
+  background:linear-gradient(to bottom,rgba(6,31,23,.92),rgba(6,31,23,.55));
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(201,162,39,.22);
+  transition:background .35s ease,box-shadow .35s ease;
+}
+.site-header.solid{background:rgba(6,31,23,.97);box-shadow:0 10px 30px -20px #000}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%}
+.brand{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.brand svg{flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.2}
+.brand-txt b{font-family:'Amiri',serif;font-size:20px;letter-spacing:.2px}
+.brand-txt span{font-size:11.5px;color:var(--gold-soft);letter-spacing:.14em}
+.nav{display:flex;align-items:center;gap:26px;font-size:15px;color:rgba(250,246,236,.82)}
+.nav a{position:relative;padding:6px 0;transition:color .2s}
+.nav a::after{content:"";position:absolute;right:0;bottom:0;height:1px;width:0;background:var(--gold);transition:width .25s}
+.nav a:hover{color:#fff}
+.nav a:hover::after{width:100%}
+.header-cta{
+  display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:999px;
+  border:1px solid rgba(201,162,39,.6);color:var(--gold-soft);font-size:14.5px;
+  transition:.25s;white-space:nowrap
+}
+.header-cta:hover{background:var(--gold);color:var(--green-950);border-color:var(--gold)}
+.burger{display:none;background:none;border:0;color:var(--cream);padding:8px}
+@media(max-width:900px){
+  .nav{display:none}
+  .header-cta{display:none}
+  .burger{display:block}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:var(--cream);isolation:isolate;
+  background:
+    radial-gradient(1100px 520px at 78% 8%,rgba(21,90,65,.75),transparent 62%),
+    radial-gradient(800px 500px at 12% 92%,rgba(16,70,51,.85),transparent 60%),
+    linear-gradient(160deg,#0a2f23 0%,#08281e 45%,#061f17 100%);
+  padding:140px 0 150px;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;opacity:.16;pointer-events:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23c9a227' stroke-width='1'><path d='M60 4 76 28 104 32 88 56 92 84 64 76 40 92 36 64 12 52 34 34Z'/><path d='M60 22 70 40 90 44 76 60 78 80 58 72 42 82 44 62 28 50 46 40Z'/></g></svg>");
+  mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 78%);
+  -webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 78%);
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.15fr .85fr;
+  align-items:center;gap:56px;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.18em;
+  color:var(--gold-soft);margin-bottom:22px
+}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(38px,5.4vw,68px);line-height:1.18;margin-bottom:6px}
+.hero h1 .light{display:block;font-size:.46em;font-weight:400;color:rgba(250,246,236,.66);margin-top:10px;letter-spacing:.02em}
+.hero-sub{
+  margin-top:26px;max-width:520px;color:rgba(250,246,236,.78);
+  font-size:17.5px;line-height:2
+}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.tag{
+  font-size:13.5px;padding:7px 15px;border-radius:999px;color:rgba(250,246,236,.9);
+  border:1px solid rgba(201,162,39,.32);background:rgba(201,162,39,.08)
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 30px;border-radius:999px;font-size:16px;font-weight:500;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s,color .2s;border:1px solid transparent
+}
+.btn-primary{background:linear-gradient(135deg,#e0c072,#c9a227);color:#0b2b20;box-shadow:0 16px 34px -18px rgba(201,162,39,.9)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 40px -18px rgba(201,162,39,.95)}
+.btn-ghost{border-color:rgba(250,246,236,.26);color:rgba(250,246,236,.92)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft)}
+
+.portrait-col{display:flex;justify-content:center}
+.portrait{
+  position:relative;width:min(360px,78vw);
+}
+.portrait-frame{
+  position:relative;border-radius:190px 190px 22px 22px;overflow:hidden;
+  border:1px solid rgba(201,162,39,.55);
+  box-shadow:0 40px 80px -40px #000, inset 0 0 0 6px rgba(250,246,236,.06);
+  aspect-ratio:3/3.7;background:#0d3a2b
+}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;filter:saturate(1.02) contrast(1.02)}
+.portrait-frame::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(6,31,23,.55),transparent 42%)
+}
+.portrait-ring{
+  position:absolute;inset:-14px;border:1px solid rgba(201,162,39,.28);
+  border-radius:204px 204px 30px 30px;pointer-events:none
+}
+.portrait-badge{
+  position:absolute;bottom:18px;right:50%;transform:translateX(50%);
+  background:rgba(6,31,23,.72);border:1px solid rgba(201,162,39,.5);
+  border-radius:999px;padding:7px 20px;font-size:13px;color:var(--gold-soft);
+  backdrop-filter:blur(6px);white-space:nowrap
+}
+
+/* ---------- stats ---------- */
+.stats{position:relative;margin-top:-70px;z-index:5}
+.stats-card{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  background:#fff;border:1px solid rgba(201,162,39,.24);border-radius:22px;
+  box-shadow:var(--shadow);overflow:hidden
+}
+.stat{padding:26px 18px;text-align:center;border-left:1px solid rgba(201,162,39,.16)}
+.stat:last-child{border-left:0}
+.stat b{display:block;font-family:'Amiri',serif;font-size:30px;color:var(--green-800);line-height:1.2}
+.stat span{font-size:13.5px;color:var(--muted)}
+
+/* ---------- sections ---------- */
+section{position:relative}
+.section{padding:96px 0}
+.section-head{text-align:center;max-width:640px;margin:0 auto 52px}
+.section-label{display:inline-block;font-size:12.5px;letter-spacing:.2em;color:var(--gold);margin-bottom:14px}
+.section-head h2{font-size:clamp(28px,3.6vw,42px);color:var(--green-900)}
+.section-head p{margin-top:16px;color:var(--muted);font-size:16.5px}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:20px}
+.ornament i{display:block;height:1px;width:54px;background:linear-gradient(to left,transparent,var(--gold-dim))}
+.ornament i:last-child{background:linear-gradient(to right,transparent,var(--gold-dim))}
+.ornament svg{opacity:.85}
+
+/* ---------- mushaf ---------- */
+.mushaf{background:linear-gradient(180deg,#faf6ec 0%,#f5efdf 100%)}
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+  margin-bottom:28px
+}
+.search{position:relative;flex:1 1 300px;max-width:420px}
+.search input{
+  width:100%;padding:13px 46px 13px 18px;border-radius:999px;border:1px solid rgba(11,53,39,.14);
+  background:#fff;font-family:inherit;font-size:15.5px;color:var(--ink);outline:none;
+  transition:border-color .2s,box-shadow .2s
+}
+.search input::placeholder{color:#9aa8a1}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.12)}
+.search svg{position:absolute;right:16px;top:50%;transform:translateY(-50%);opacity:.45}
+.filters{display:flex;gap:8px;background:rgba(11,53,39,.05);padding:5px;border-radius:999px}
+.chip{
+  border:0;background:none;font-family:inherit;font-size:14.5px;padding:8px 18px;border-radius:999px;
+  color:#4c5f56;cursor:pointer;transition:.2s
+}
+.chip.active{background:var(--green-800);color:var(--cream);box-shadow:0 8px 18px -12px rgba(8,40,30,.9)}
+.count{font-size:13.5px;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:14px}
+.surah{
+  position:relative;display:flex;align-items:center;gap:14px;
+  background:#fff;border:1px solid rgba(11,53,39,.09);border-radius:16px;
+  padding:15px 16px;cursor:pointer;transition:transform .18s,border-color .18s,box-shadow .18s;
+  text-align:right;font-family:inherit;width:100%
+}
+.surah:hover{transform:translateY(-2px);border-color:rgba(201,162,39,.55);box-shadow:0 16px 30px -24px rgba(8,40,30,.6)}
+.surah .num{
+  flex:none;width:42px;height:42px;display:grid;place-items:center;
+  font-family:'Amiri',serif;font-size:16px;color:var(--green-800);
+  background:radial-gradient(circle at 50% 40%,#fdf8ea,#f2e7c8);
+  border:1px solid rgba(201,162,39,.45);
+  border-radius:14px;
+  clip-path:polygon(50% 0,79% 10%,100% 35%,92% 70%,65% 95%,35% 95%,8% 70%,0 35%,21% 10%);
+}
+.surah .info{min-width:0;flex:1}
+.surah .nm{font-family:'Amiri',serif;font-size:19px;color:var(--green-900);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.surah .mt{font-size:12.5px;color:var(--muted);display:flex;gap:7px;align-items:center}
+.surah .mt i{width:3px;height:3px;border-radius:50%;background:var(--gold);display:inline-block}
+.surah .play{
+  flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid rgba(11,53,39,.12);color:var(--green-700);opacity:.55;transition:.2s
+}
+.surah:hover .play{opacity:1;border-color:var(--gold);color:var(--gold)}
+.surah.playing{border-color:var(--gold);background:linear-gradient(135deg,#fffdf5,#fbf2d9)}
+.surah.playing .play{background:var(--gold);color:#0b2b20;border-color:var(--gold);opacity:1}
+.surah.playing .nm{color:var(--green-950)}
+.empty{padding:40px;text-align:center;color:var(--muted);grid-column:1/-1}
+
+/* ---------- about ---------- */
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.about-photo{position:relative}
+.about-photo .frame{
+  border-radius:24px;overflow:hidden;border:1px solid rgba(201,162,39,.4);
+  box-shadow:0 40px 70px -46px rgba(6,31,23,.75)
+}
+.about-photo img{aspect-ratio:4/4.6;object-fit:cover;object-position:50% 6%}
+.about-photo .plate{
+  position:absolute;bottom:-26px;left:-18px;background:var(--green-900);color:var(--cream);
+  border-radius:16px;padding:16px 22px;border:1px solid rgba(201,162,39,.45);
+  box-shadow:0 24px 40px -30px #000
+}
+.about-photo .plate b{display:block;font-family:'Amiri',serif;font-size:19px;color:var(--gold-soft)}
+.about-photo .plate span{font-size:12.5px;color:rgba(250,246,236,.72)}
+.about-copy h2{font-size:clamp(28px,3.4vw,40px);color:var(--green-900);margin-bottom:8px}
+.about-copy .lead{margin-top:18px;color:#43544b;font-size:17px;line-height:2}
+.bio-list{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:16px}
+.bio-list li{display:flex;gap:14px;align-items:flex-start;font-size:16px;color:#2f4038}
+.bio-list .mark{
+  flex:none;width:26px;height:26px;margin-top:4px;display:grid;place-items:center;
+  color:var(--gold);border:1px solid rgba(201,162,39,.45);border-radius:50%;font-size:12px
+}
+.quote{
+  margin-top:34px;padding:22px 26px;border-right:3px solid var(--gold);
+  background:linear-gradient(to left,rgba(201,162,39,.07),transparent);
+  border-radius:12px;font-family:'Amiri',serif;font-size:20px;color:var(--green-800);line-height:1.9
+}
+
+/* ---------- contact ---------- */
+.contact{
+  background:
+    radial-gradient(900px 400px at 80% 0%,rgba(21,90,65,.55),transparent 60%),
+    linear-gradient(160deg,#0a2f23,#061f17);
+  color:var(--cream);padding:90px 0
+}
+.contact-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.contact h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}
+.contact p{color:rgba(250,246,236,.75);font-size:16.5px;max-width:460px}
+.contact-card{
+  background:rgba(250,246,236,.05);border:1px solid rgba(201,162,39,.3);
+  border-radius:20px;padding:30px;backdrop-filter:blur(6px)
+}
+.contact-row{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid rgba(250,246,236,.1)}
+.contact-row:last-child{border-bottom:0}
+.contact-row .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;
+  background:rgba(201,162,39,.14);border:1px solid rgba(201,162,39,.35);color:var(--gold-soft)
+}
+.contact-row .lbl{font-size:12.5px;color:rgba(250,246,236,.55);letter-spacing:.08em}
+.contact-row .val{font-size:17px;color:#fff;direction:ltr;text-align:right;font-family:'Tajawal',sans-serif}
+
+/* ---------- footer ---------- */
+footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130px;font-size:14px}
+.foot-inner{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+.foot-brand{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.foot-brand b{font-family:'Amiri',serif;font-size:18px}
+.foot-links{display:flex;gap:22px}
+.foot-links a:hover{color:var(--gold-soft)}
+
+/* ---------- player ---------- */
+.player{
+  position:fixed;inset:auto 0 0 0;z-index:70;
+  background:rgba(6,31,23,.97);border-top:1px solid rgba(201,162,39,.3);
+  color:var(--cream);backdrop-filter:blur(12px);
+  box-shadow:0 -20px 40px -30px #000
+}
+.player-inner{display:flex;align-items:center;gap:20px;padding:12px 0}
+.p-main{display:flex;align-items:center;gap:12px}
+.p-btn{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none;
+  background:none;border:1px solid rgba(250,246,236,.22);color:var(--cream);cursor:pointer;transition:.2s
+}
+.p-btn:hover{border-color:var(--gold);color:var(--gold-soft)}
+.p-btn.play-main{width:52px;height:52px;background:linear-gradient(135deg,#e0c072,#c9a227);color:#0b2b20;border:0}
+.p-btn.play-main:hover{transform:scale(1.04);color:#0b2b20}
+.p-track{flex:1;min-width:0}
+.p-top{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:8px}
+.p-title{font-family:'Amiri',serif;font-size:18px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p-title small{font-family:'Tajawal',sans-serif;font-size:12.5px;color:rgba(250,246,236,.55);margin-right:8px}
+.p-time{font-size:12.5px;color:rgba(250,246,236,.62);font-variant-numeric:tabular-nums;white-space:nowrap;direction:ltr}
+.p-bar{
+  position:relative;height:5px;border-radius:99px;background:rgba(250,246,236,.16);cursor:pointer
+}
+.p-fill{position:absolute;inset:0 0 0 auto;width:0;border-radius:99px;background:linear-gradient(270deg,#c9a227,#e2c477)}
+.p-knob{
+  position:absolute;top:50%;right:0;width:12px;height:12px;border-radius:50%;background:#fff;
+  transform:translate(50%,-50%);box-shadow:0 0 0 4px rgba(201,162,39,.28);opacity:0;transition:opacity .2s
+}
+.p-bar:hover .p-knob{opacity:1}
+.p-extra{display:flex;align-items:center;gap:10px}
+.vol{display:flex;align-items:center;gap:8px}
+.vol input{
+  -webkit-appearance:none;appearance:none;width:80px;height:4px;border-radius:99px;
+  background:rgba(250,246,236,.2);outline:none
+}
+.vol input::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:var(--gold-soft);cursor:pointer}
+.vol input::-moz-range-thumb{width:12px;height:12px;border:0;border-radius:50%;background:var(--gold-soft);cursor:pointer}
+/* ---------- mushaf tabs ---------- */
+.mushaf-tabs{display:flex;gap:14px;justify-content:center;margin-bottom:40px;flex-wrap:wrap}
+.mtab{
+  font-family:'Amiri',serif;font-size:19px;padding:14px 30px;border-radius:16px;cursor:pointer;
+  border:1px solid rgba(11,53,39,.14);background:#fff;color:var(--green-800);
+  display:flex;flex-direction:column;align-items:center;gap:2px;transition:.22s;min-width:200px
+}
+.mtab span{font-family:'Tajawal',sans-serif;font-size:12px;color:var(--muted);letter-spacing:.02em}
+.mtab:hover{border-color:rgba(201,162,39,.55)}
+.mtab.active{background:var(--green-800);color:#fff;border-color:var(--green-800);box-shadow:0 18px 34px -26px rgba(8,40,30,.9)}
+.mtab.active span{color:rgba(226,196,119,.9)}
+.mushaf-note{text-align:center;font-size:13.5px;color:var(--muted);margin:-24px 0 34px}
+@media(max-width:860px){
+  .hero{padding:120px 0 120px}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .portrait{width:min(280px,70vw);order:-1}
+  .stats-card{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-left:0}
+  .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid rgba(201,162,39,.16)}
+  .about-grid{grid-template-columns:1fr;gap:56px}
+  .contact-inner{grid-template-columns:1fr;gap:32px}
+  .section{padding:70px 0}
+  .player-inner{gap:12px;padding:10px 0}
+  .p-extra .vol{display:none}
+  .p-btn.prev,.p-btn.next{display:none}
+  .mushaf-tabs{flex-wrap:nowrap;gap:10px}
+  .mtab{min-width:0;flex:1;padding:12px 10px;font-size:17px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+  .surah{padding:12px}
+  .surah .play{display:none}
+  footer{padding-bottom:120px}
+}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ---------- share ---------- */
+.p-share{
+  width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none;
+  background:none;border:1px solid rgba(250,246,236,.22);color:var(--cream);cursor:pointer;
+  transition:.2s;opacity:.45;pointer-events:none
+}
+.p-share.on{opacity:1;pointer-events:auto}
+.p-share.on:hover{border-color:var(--gold);color:var(--gold-soft)}
+.toast{
+  position:fixed;bottom:96px;left:50%;transform:translate(-50%,14px);z-index:90;
+  background:rgba(6,31,23,.96);color:var(--cream);border:1px solid rgba(201,162,39,.45);
+  border-radius:999px;padding:10px 22px;font-size:14px;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;white-space:nowrap
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- share sheet ---------- */
+.sheet-back{position:fixed;inset:0;z-index:95;background:rgba(6,31,23,.55);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .22s}
+.sheet-back.show{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:96;background:#fff;border-radius:22px 22px 0 0;padding:22px 20px 26px;transform:translateY(105%);transition:transform .28s cubic-bezier(.2,.8,.2,1);box-shadow:0 -20px 50px -30px #000;max-width:520px;margin:0 auto}
+.sheet.show{transform:none}
+.sheet h3{font-size:19px;color:var(--green-900);text-align:center;margin-bottom:4px}
+.sheet p{text-align:center;font-size:13px;color:var(--muted);margin-bottom:18px}
+.share-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.share-item{border:1px solid rgba(11,53,39,.1);background:#fcfaf3;border-radius:14px;padding:14px 6px 10px;display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer;font-family:inherit;font-size:12.5px;color:#3c4f46;transition:.18s}
+.share-item:hover{border-color:rgba(201,162,39,.6);transform:translateY(-2px)}
+.share-item svg{width:26px;height:26px}
+.sheet-close{display:block;width:100%;margin-top:16px;padding:12px;border-radius:12px;border:1px solid rgba(11,53,39,.12);background:#fff;font-family:inherit;font-size:15px;color:#3c4f46;cursor:pointer}
+
+/* ---------- islamic ornament layer ---------- */
+.hero::before{
+  content:"";position:absolute;inset:0;opacity:.13;pointer-events:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'><g fill='none' stroke='%23c9a227' stroke-width='.7'><path d='M42 6 51 20 67 24 58 38 60 55 44 50 29 58 28 41 15 33 30 26Z'/><path d='M42 20 47 30 57 33 50 41 51 52 41 48 32 53 32 42 23 36 33 31Z'/><circle cx='42' cy='37' r='3'/></g></svg>");
+  mask-image:radial-gradient(ellipse at 62% 38%,#000 12%,transparent 72%);
+  -webkit-mask-image:radial-gradient(ellipse at 62% 38%,#000 12%,transparent 72%);
+}
+.islamic-soft{
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'><g fill='none' stroke='%230b3527' stroke-width='.6' opacity='.5'><path d='M42 6 51 20 67 24 58 38 60 55 44 50 29 58 28 41 15 33 30 26Z'/></g></svg>");
+  background-size:84px 84px
+}
+.divider{display:flex;align-items:center;justify-content:center;gap:14px;padding:0 24px}
+.divider i{height:1px;flex:1;max-width:340px;background:linear-gradient(to left,transparent,rgba(201,162,39,.45))}
+.divider i:last-child{background:linear-gradient(to right,transparent,rgba(201,162,39,.45))}
+.divider svg{opacity:.9}
+
+/* ---------- adhkar band ---------- */
+.adhkar{
+  position:relative;overflow:hidden;background:linear-gradient(90deg,#061f17,#0b3527 50%,#061f17);
+  border-top:1px solid rgba(201,162,39,.32);border-bottom:1px solid rgba(201,162,39,.32);
+  padding:16px 0;white-space:nowrap
+}
+.adhkar-track{display:inline-flex;align-items:center;gap:26px;animation:slide 46s linear infinite;will-change:transform}
+.adhkar span{font-family:'Amiri',serif;font-size:19px;color:rgba(226,196,119,.92)}
+.adhkar em{color:rgba(201,162,39,.55);font-style:normal;font-size:13px}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(50%)}}
+@media(prefers-reduced-motion:reduce){.adhkar-track{animation:none}}
+
+/* ---------- credentials ---------- */
+.cred{background:#fff}
+.cred-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.cred-card{
+  border:1px solid rgba(11,53,39,.1);border-radius:18px;padding:26px 24px;background:linear-gradient(180deg,#fff,#fcfaf3);
+  transition:border-color .2s,box-shadow .2s,transform .2s
+}
+.cred-card:hover{border-color:rgba(201,162,39,.5);transform:translateY(-2px);box-shadow:0 20px 34px -28px rgba(8,40,30,.7)}
+.cred-card h3{font-size:20px;color:var(--green-900);margin-bottom:6px}
+.cred-card .kicker{font-size:12px;letter-spacing:.14em;color:var(--gold);display:block;margin-bottom:10px}
+.cred-card p{font-size:15px;color:#4b5c53;line-height:1.9}
+.cred-card ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.cred-card li{font-size:14.5px;color:#4b5c53;padding-right:16px;position:relative}
+.cred-card li::before{content:"◆";position:absolute;right:0;top:0;color:var(--gold);font-size:9px}
+.review{margin-top:22px;border:1px solid rgba(11,53,39,.1);border-radius:18px;padding:26px 24px;background:#fbf8ef}
+.review h3{font-size:19px;color:var(--green-900);margin-bottom:4px}
+.review p{font-size:14.5px;color:#4b5c53;margin-bottom:14px}
+.review .names{display:flex;flex-wrap:wrap;gap:8px}
+.review .names span{font-size:13.5px;padding:6px 13px;border-radius:999px;background:#fff;border:1px solid rgba(201,162,39,.3);color:var(--green-800)}
+@media(max-width:900px){.cred-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="hdr">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <svg width="38" height="38" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M24 2 30 16 45 18 34 29 37 44 24 36 11 44 14 29 3 18 18 16Z" stroke="#c9a227" stroke-width="1.2" opacity=".9"/>
+        <circle cx="24" cy="24" r="7" stroke="#e2c477" stroke-width="1.1" opacity=".8"/>
+      </svg>
+      <span class="brand-txt"><b>الحسيني العزازي</b><span>قارئ القرآن الكريم</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#top">الرئيسية</a>
+      <a href="#mushaf">المصحف المرتل</a>
+      <a href="#about">عن الشيخ</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <a class="header-cta" href="#mushaf">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      استمع الآن
+    </a>
+    <button class="burger" aria-label="القائمة">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">الموقع الرسمي</span>
+        <h1>الشيخ الحسيني العزازي
+          <span class="light">الحسيني السيد علي عبد الغني العزازي</span>
+        </h1>
+        <p class="hero-sub">قارئ القرآن الكريم، ومجاز بالقراءات العشر من الأزهر الشريف، وأستاذ للقراءات. استمع إلى المصحف المرتل كاملًا برواية حفص عن عاصم، واستكشف مسيرته في خدمة كتاب الله.</p>
+        <div class="hero-tags">
+          <span class="tag">إجازة بالقراءات العشر</span>
+          <span class="tag">رواية حفص عن عاصم</span>
+          <span class="tag">المصحف المرتل والمعلّم</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#mushaf">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            استمع للمصحف
+          </a>
+          <a class="btn btn-ghost" href="#about">عن الشيخ</a>
+        </div>
+      </div>
+      <div class="portrait-col">
+        <div class="portrait">
+          <span class="portrait-ring"></span>
+          <div class="portrait-frame">
+            <img src="photo.jpg" alt="الشيخ الحسيني العزازي" width="630" height="778">
+          </div>
+          <span class="portrait-badge">مجاز بالقراءات العشر</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap stats">
+    <div class="stats-card reveal">
+      <div class="stat"><b>١١٤</b><span>سورة بصوت الشيخ</span></div>
+      <div class="stat"><b>١٠</b><span>قراءات مُجاز بها</span></div>
+      <div class="stat"><b>١٩٨٦</b><span>إجازة الأزهر في القراءات</span></div>
+      <div class="stat"><b>حفص</b><span>رواية المصحف المرتل</span></div>
+    </div>
+  </div>
+
+  <div class="adhkar" aria-hidden="true">
+    <div class="adhkar-track">
+      <span>سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ</span><em>✦</em>
+      <span>اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ</span><em>✦</em>
+      <span>لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ</span><em>✦</em>
+      <span>لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</span><em>✦</em>
+      <span>أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ</span><em>✦</em>
+      <span>سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ</span><em>✦</em>
+      <span>سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ</span><em>✦</em>
+      <span>اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ</span><em>✦</em>
+      <span>لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ</span><em>✦</em>
+      <span>لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</span><em>✦</em>
+      <span>أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ</span><em>✦</em>
+      <span>سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ</span><em>✦</em>
+    </div>
+  </div>
+
+  <section class="section mushaf" id="mushaf">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label">المصحف المرتل</span>
+        <h2>استمع إلى المصحف كاملًا</h2>
+        <p>١١٤ سورة بصوت الشيخ الحسيني العزازي، برواية حفص عن عاصم، بجودة عالية وروابط مباشرة.</p>
+        <div class="ornament">
+          <i></i>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="1.2"><path d="M12 2 15 9 22 12 15 15 12 22 9 15 2 12 9 9Z"/></svg>
+          <i></i>
+        </div>
+      </div>
+
+      <div class="mushaf-tabs reveal">
+        <button class="mtab active" data-m="murattal">المصحف المرتل<span>١١٤ سورة · ٢٨ ساعة</span></button>
+        <button class="mtab" data-m="muallim">المصحف المعلّم<span>١١٤ سورة · ٥٥ ساعة</span></button>
+      </div>
+      <p class="mushaf-note" id="mnote">تلاوة مرتّلة كاملة برواية حفص عن عاصم.</p>
+
+      <div class="toolbar reveal">
+        <div class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="ابحث باسم السورة…" aria-label="ابحث باسم السورة">
+        </div>
+        <div class="filters" role="tablist" aria-label="تصفية السور">
+          <button class="chip active" data-filter="all">الكل</button>
+          <button class="chip" data-filter="مكية">مكية</button>
+          <button class="chip" data-filter="مدنية">مدنية</button>
+        </div>
+        <span class="count" id="count"></span>
+      </div>
+
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-photo reveal">
+        <div class="frame"><img src="photo.jpg" alt="الشيخ الحسيني العزازي" width="630" height="778"></div>
+        <div class="plate"><b>الشيخ الحسيني العزازي</b><span>قارئ ومُقرئ — الأزهر الشريف</span></div>
+      </div>
+      <div class="about-copy reveal">
+        <span class="section-label">سيرة الشيخ</span>
+        <h2>مسيرة في خدمة كتاب الله</h2>
+        <p class="lead">ولد الشيخ الحسيني السيد علي عبد الغني العزازي في مصر عام ١٩٥٦. تلقّى القراءات على يد علماء الأزهر الشريف وحصل على الشهادات العالية في القراءات عام ١٩٨٦–١٩٨٧، ثم أجيز بالقراءات العشر من طريق الشاطبية والدرّة بالسند المتصل، وبقراءة حفص عن عاصم من طريق الشاطبية ومن طريق الطيبة. عمل مدرّسًا للقرآن الكريم والقراءات في الأزهر الشريف، وفي مدارس الحرس الوطني بالسعودية، وفي جامعة قطر، وسجّل المصحف المرتل والمصحف المعلّم ومراجعة عدد من المصاحف المطبوعة.</p>
+        <ul class="bio-list">
+          <li><span class="mark">✦</span><span><b>الشهادات العالية في القراءات</b> — الأزهر الشريف، ١٩٨٦–١٩٨٧.</span></li>
+          <li><span class="mark">✦</span><span><b>إجازة بالقراءات العشر</b> من طريق الشاطبية والدرّة، بالسند المتصل.</span></li>
+          <li><span class="mark">✦</span><span><b>إجازة بقراءة حفص عن عاصم</b> من طريق الشاطبية (التوسط في المنفصل).</span></li>
+          <li><span class="mark">✦</span><span><b>إجازة بقراءة حفص عن عاصم</b> من طريق الطيبة (القصر في المنفصل).</span></li>
+          <li><span class="mark">✦</span><span><b>تدريس القراءات</b> بالأزهر الشريف، وبجامعة قطر، وبمدارس الحرس الوطني بجدة.</span></li>
+          <li><span class="mark">✦</span><span><b>تسجيل المصاحف</b> المرتل والمعلّم ومصحف برواية ورش عن نافع، وأحكام التلاوة.</span></li>
+        </ul>
+        <div class="quote">﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾<span style="display:block;font-family:'Tajawal',sans-serif;font-size:13px;color:var(--muted);margin-top:6px">سورة المزمل — الآية ٤</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cred islamic-soft" id="record">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label">الأعمال والمسيرة</span>
+        <h2>مناصب ومصاحف مسجّلة</h2>
+        <p>مسيرة تعليمية طويلة في مصر والسعودية وقطر، وتسجيلات صوتية للمصحف كاملًا بروايات متعددة.</p>
+        <div class="ornament"><i></i>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="1.2"><path d="M12 2 15 9 22 12 15 15 12 22 9 15 2 12 9 9Z"/></svg>
+        <i></i></div>
+      </div>
+      <div class="cred-grid">
+        <div class="cred-card reveal">
+          <span class="kicker">التدريس</span>
+          <h3>مدرّس للقراءات</h3>
+          <ul>
+            <li>جامعة قطر — قسم أصول الدين، كلية الشريعة (٢٠٠٥–٢٠٠٨).</li>
+            <li>الأزهر الشريف — مدرّس القرآن والقراءات.</li>
+            <li>مدارس الحرس الوطني بالسعودية (١٩٩١–١٩٩٧).</li>
+          </ul>
+        </div>
+        <div class="cred-card reveal">
+          <span class="kicker">الإمامة والخطابة</span>
+          <h3>إمام وخطيب</h3>
+          <ul>
+            <li>مسجد عبد اللطيف جميل — جدة.</li>
+            <li>مسجد سليمان الأسود — جدة.</li>
+            <li>مسجد الإسراء ومسجد البدر — جدة.</li>
+            <li>خطبة الجمعة في مصر.</li>
+          </ul>
+        </div>
+        <div class="cred-card reveal">
+          <span class="kicker">التسجيلات</span>
+          <h3>مصاحف بصوته</h3>
+          <ul>
+            <li>المصحف المرتل كاملًا — حفص عن عاصم.</li>
+            <li>المصحف المعلّم بترديد الأطفال.</li>
+            <li>مصحف برواية ورش عن نافع — يُذاع على قناة المجد.</li>
+            <li>أحكام التلاوة على أقراص مدمجة.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="review reveal">
+        <h3>مراجعة المصاحف المطبوعة</h3>
+        <p>راجع عددًا من المصاحف الصادرة لدى دار البلاغ بالمملكة العربية السعودية، منها مصاحف:</p>
+        <div class="names">
+          <span>سعود الشريم</span><span>عبد الرحمن السديس</span><span>علي جابر</span>
+          <span>عبد الودود مقبول حنيف</span><span>عبد الرحمن الحذيفي</span><span>محمد أيوب</span>
+          <span>عبد الباري الثبيتي</span><span>أبو بكر الشاطري</span><span>هاني الرفاعي</span>
+          <span>محمد صالح أبو زيد</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <div>
+        <span class="section-label">للتواصل</span>
+        <h2>للاستفسار والتواصل</h2>
+        <p>لأي استفسار عن التسجيلات، أو دعوة للتسجيل والتلاوة، يمكن التواصل مباشرة.</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-row">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6.3 6.3l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg></span>
+          <div><div class="lbl">هاتف</div><div class="val"><a href="tel:+201023838239">+20 102 383 8239</a></div></div>
+        </div>
+        <div class="contact-row">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <div><div class="lbl">الدعوات والتسجيل</div><div class="val" style="direction:rtl">عبر الهاتف مباشرة</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <svg width="30" height="30" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M24 2 30 16 45 18 34 29 37 44 24 36 11 44 14 29 3 18 18 16Z" stroke="#c9a227" stroke-width="1.2" opacity=".85"/>
+      </svg>
+      <b>الشيخ الحسيني العزازي</b>
+    </div>
+    <div class="foot-links">
+      <a href="#mushaf">المصحف المرتل</a>
+      <a href="#about">عن الشيخ</a>
+      <a href="#contact">تواصل</a>
+    </div>
+    <div>© ٢٠٢٦ — جميع التسجيلات بصوت الشيخ الحسيني العزازي. جميع الحقوق محفوظة.</div>
+  </div>
+</footer>
+
+<div class="player" id="player">
+  <div class="wrap player-inner">
+    <div class="p-main">
+      <button class="p-btn play-main" id="playBtn" aria-label="تشغيل">
+        <svg id="playIcon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <button class="p-btn prev" id="prevBtn" aria-label="السورة السابقة">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zM20 6v12l-9-6z"/></svg>
+      </button>
+      <button class="p-btn next" id="nextBtn" aria-label="السورة التالية">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM4 6v12l9-6z"/></svg>
+      </button>
+    </div>
+    <div class="p-track">
+      <div class="p-top">
+        <div class="p-title" id="pTitle">اختر سورة للاستماع <small>رواية حفص عن عاصم</small></div>
+        <div class="p-time" id="pTime">0:00 / 0:00</div>
+      </div>
+      <div class="p-bar" id="pBar">
+        <div class="p-fill" id="pFill"></div>
+        <div class="p-knob" id="pKnob"></div>
+      </div>
+    </div>
+    <div class="p-extra">
+      <button class="p-share" id="shareBtn" aria-label="مشاركة السورة">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 16V4"/><path d="m8 8 4-4 4 4"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
+      </button>
+      <div class="vol">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="rgba(250,246,236,.7)" stroke-width="1.6"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 8.5a5 5 0 0 1 0 7"/></svg>
+        <input id="vol" type="range" min="0" max="1" step="0.01" value="1" aria-label="مستوى الصوت">
+      </div>
+    </div>
+  </div>
+</div>
+<div class="sheet-back" id="sheetBack"></div>
+<div class="sheet" id="sheet" role="dialog" aria-label="مشاركة السورة">
+  <h3>مشاركة السورة</h3>
+  <p id="sheetSub">رابط الموقع مع اسم السورة</p>
+  <div class="share-grid">
+    <button class="share-item" data-share="whatsapp" aria-label="مشاركة على واتساب">
+      <svg viewBox="0 0 24 24" fill="#25D366"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.4.1-.6.3-.7.7-.9 1.6-.7 2.6.4 1.9 1.7 3.6 3.4 4.6 1.5.9 2.7 1 3.6.8.6-.2 1.1-.6 1.4-1.2.1-.2.1-.4 0-.5Z"/></svg>
+      <span class="lbl">واتساب</span>
+    </button>
+    <button class="share-item" data-share="facebook" aria-label="مشاركة على فيسبوك">
+      <svg viewBox="0 0 24 24" fill="#1877F2"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></svg>
+      <span class="lbl">فيسبوك</span>
+    </button>
+    <button class="share-item" data-share="youtube" aria-label="نسخ الرابط ليوتيوب">
+      <svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23 12s0-3.5-.4-5.2a2.7 2.7 0 0 0-1.9-1.9C19 4.5 12 4.5 12 4.5s-7 0-8.7.4a2.7 2.7 0 0 0-1.9 1.9C1 8.5 1 12 1 12s0 3.5.4 5.2a2.7 2.7 0 0 0 1.9 1.9c1.7.4 8.7.4 8.7.4s7 0 8.7-.4a2.7 2.7 0 0 0 1.9-1.9C23 15.5 23 12 23 12ZM9.8 15.5v-7l6 3.5-6 3.5Z"/></svg>
+      <span class="lbl">يوتيوب</span>
+    </button>
+    <button class="share-item" data-share="copy" aria-label="نسخ الرابط">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#0f4433" stroke-width="1.7"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+      <span class="lbl">نسخ الرابط</span>
+    </button>
+  </div>
+  <button class="sheet-close" id="sheetClose">إغلاق</button>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const SURAHS = [{"n":1,"name":"الفاتحة","type":"مكية","ayahs":7,"dur":72},{"n":2,"name":"البقرة","type":"مدنية","ayahs":286,"dur":8281},{"n":3,"name":"آل عمران","type":"مدنية","ayahs":200,"dur":4520},{"n":4,"name":"النساء","type":"مدنية","ayahs":176,"dur":4702},{"n":5,"name":"المائدة","type":"مدنية","ayahs":120,"dur":4123},{"n":6,"name":"الأنعام","type":"مكية","ayahs":165,"dur":4217},{"n":7,"name":"الأعراف","type":"مكية","ayahs":206,"dur":4437},{"n":8,"name":"الأنفال","type":"مدنية","ayahs":75,"dur":1584},{"n":9,"name":"التوبة","type":"مدنية","ayahs":129,"dur":3292},{"n":10,"name":"يونس","type":"مكية","ayahs":109,"dur":2344},{"n":11,"name":"هود","type":"مكية","ayahs":123,"dur":2564},{"n":12,"name":"يوسف","type":"مكية","ayahs":111,"dur":2397},{"n":13,"name":"الرعد","type":"مدنية","ayahs":43,"dur":1083},{"n":14,"name":"ابراهيم","type":"مكية","ayahs":52,"dur":1349},{"n":15,"name":"الحجر","type":"مكية","ayahs":99,"dur":989},{"n":16,"name":"النحل","type":"مكية","ayahs":128,"dur":2504},{"n":17,"name":"الإسراء","type":"مكية","ayahs":111,"dur":2074},{"n":18,"name":"الكهف","type":"مكية","ayahs":110,"dur":2042},{"n":19,"name":"مريم","type":"مكية","ayahs":98,"dur":1203},{"n":20,"name":"طه","type":"مكية","ayahs":135,"dur":1619},{"n":21,"name":"الأنبياء","type":"مكية","ayahs":112,"dur":1547},{"n":22,"name":"الحج","type":"مدنية","ayahs":78,"dur":1598},{"n":23,"name":"المؤمنون","type":"مكية","ayahs":118,"dur":1247},{"n":24,"name":"النور","type":"مدنية","ayahs":64,"dur":1648},{"n":25,"name":"الفرقان","type":"مكية","ayahs":77,"dur":1184},{"n":26,"name":"الشعراء","type":"مكية","ayahs":227,"dur":1699},{"n":27,"name":"النمل","type":"مكية","ayahs":93,"dur":1442},{"n":28,"name":"القصص","type":"مكية","ayahs":88,"dur":1794},{"n":29,"name":"العنكبوت","type":"مكية","ayahs":69,"dur":1269},{"n":30,"name":"الروم","type":"مكية","ayahs":60,"dur":1090},{"n":31,"name":"لقمان","type":"مكية","ayahs":34,"dur":700},{"n":32,"name":"السجدة","type":"مكية","ayahs":30,"dur":526},{"n":33,"name":"الأحزاب","type":"مدنية","ayahs":73,"dur":1728},{"n":34,"name":"سبأ","type":"مكية","ayahs":54,"dur":1117},{"n":35,"name":"فاطر","type":"مكية","ayahs":45,"dur":974},{"n":36,"name":"يس","type":"مكية","ayahs":83,"dur":1015},{"n":37,"name":"الصافات","type":"مكية","ayahs":182,"dur":1241},{"n":38,"name":"ص","type":"مكية","ayahs":88,"dur":969},{"n":39,"name":"الزمر","type":"مكية","ayahs":75,"dur":1421},{"n":40,"name":"غافر","type":"مكية","ayahs":85,"dur":1551},{"n":41,"name":"فصلت","type":"مكية","ayahs":54,"dur":1027},{"n":42,"name":"الشورى","type":"مكية","ayahs":53,"dur":1139},{"n":43,"name":"الزخرف","type":"مكية","ayahs":89,"dur":1155},{"n":44,"name":"الدخان","type":"مكية","ayahs":59,"dur":499},{"n":45,"name":"الجاثية","type":"مكية","ayahs":37,"dur":588},{"n":46,"name":"الأحقاف","type":"مكية","ayahs":35,"dur":810},{"n":47,"name":"محمد","type":"مدنية","ayahs":38,"dur":682},{"n":48,"name":"الفتح","type":"مدنية","ayahs":29,"dur":654},{"n":49,"name":"الحجرات","type":"مدنية","ayahs":18,"dur":483},{"n":50,"name":"ق","type":"مكية","ayahs":45,"dur":521},{"n":51,"name":"الذاريات","type":"مكية","ayahs":60,"dur":518},{"n":52,"name":"الطور","type":"مكية","ayahs":49,"dur":455},{"n":53,"name":"النجم","type":"مكية","ayahs":62,"dur":477},{"n":54,"name":"القمر","type":"مكية","ayahs":55,"dur":470},{"n":55,"name":"الرحمن","type":"مدنية","ayahs":78,"dur":620},{"n":56,"name":"الواقعة","type":"مكية","ayahs":96,"dur":612},{"n":57,"name":"الحديد","type":"مدنية","ayahs":29,"dur":754},{"n":58,"name":"المجادلة","type":"مدنية","ayahs":22,"dur":679},{"n":59,"name":"الحشر","type":"مدنية","ayahs":24,"dur":622},{"n":60,"name":"الممتحنة","type":"مدنية","ayahs":13,"dur":500},{"n":61,"name":"الصف","type":"مدنية","ayahs":14,"dur":289},{"n":62,"name":"الجمعة","type":"مدنية","ayahs":11,"dur":230},{"n":63,"name":"المنافقون","type":"مدنية","ayahs":11,"dur":254},{"n":64,"name":"التغابن","type":"مدنية","ayahs":18,"dur":328},{"n":65,"name":"الطلاق","type":"مدنية","ayahs":12,"dur":364},{"n":66,"name":"التحريم","type":"مدنية","ayahs":12,"dur":356},{"n":67,"name":"الملك","type":"مكية","ayahs":30,"dur":454},{"n":68,"name":"القلم","type":"مكية","ayahs":52,"dur":492},{"n":69,"name":"الحاقة","type":"مكية","ayahs":52,"dur":420},{"n":70,"name":"المعارج","type":"مكية","ayahs":44,"dur":340},{"n":71,"name":"نوح","type":"مكية","ayahs":28,"dur":344},{"n":72,"name":"الجن","type":"مكية","ayahs":28,"dur":348},{"n":73,"name":"المزمل","type":"مكية","ayahs":20,"dur":272},{"n":74,"name":"المدثر","type":"مكية","ayahs":56,"dur":378},{"n":75,"name":"القيامة","type":"مكية","ayahs":40,"dur":240},{"n":76,"name":"الإنسان","type":"مدنية","ayahs":31,"dur":364},{"n":77,"name":"المرسلات","type":"مكية","ayahs":50,"dur":300},{"n":78,"name":"النبأ","type":"مكية","ayahs":40,"dur":281},{"n":79,"name":"النازعات","type":"مكية","ayahs":46,"dur":252},{"n":80,"name":"عبس","type":"مكية","ayahs":42,"dur":209},{"n":81,"name":"التكوير","type":"مكية","ayahs":29,"dur":169},{"n":82,"name":"الإنفطار","type":"مكية","ayahs":19,"dur":137},{"n":83,"name":"المطففين","type":"مكية","ayahs":36,"dur":264},{"n":84,"name":"الانشقاق","type":"مكية","ayahs":25,"dur":161},{"n":85,"name":"البروج","type":"مكية","ayahs":22,"dur":164},{"n":86,"name":"الطارق","type":"مكية","ayahs":17,"dur":106},{"n":87,"name":"الأعلى","type":"مكية","ayahs":19,"dur":116},{"n":88,"name":"الغاشية","type":"مكية","ayahs":26,"dur":136},{"n":89,"name":"الفجر","type":"مكية","ayahs":30,"dur":207},{"n":90,"name":"البلد","type":"مكية","ayahs":20,"dur":126},{"n":91,"name":"الشمس","type":"مكية","ayahs":15,"dur":95},{"n":92,"name":"الليل","type":"مكية","ayahs":21,"dur":122},{"n":93,"name":"الضحى","type":"مكية","ayahs":11,"dur":78},{"n":94,"name":"الشرح","type":"مكية","ayahs":8,"dur":57},{"n":95,"name":"التين","type":"مكية","ayahs":8,"dur":69},{"n":96,"name":"العلق","type":"مكية","ayahs":19,"dur":109},{"n":97,"name":"القدر","type":"مكية","ayahs":5,"dur":60},{"n":98,"name":"البينة","type":"مدنية","ayahs":8,"dur":134},{"n":99,"name":"الزلزلة","type":"مدنية","ayahs":8,"dur":70},{"n":100,"name":"العاديات","type":"مكية","ayahs":11,"dur":85},{"n":101,"name":"القارعة","type":"مكية","ayahs":11,"dur":68},{"n":102,"name":"التكاثر","type":"مكية","ayahs":8,"dur":64},{"n":103,"name":"العصر","type":"مكية","ayahs":3,"dur":42},{"n":104,"name":"الهمزة","type":"مكية","ayahs":9,"dur":68},{"n":105,"name":"الفيل","type":"مكية","ayahs":5,"dur":56},{"n":106,"name":"قريش","type":"مكية","ayahs":4,"dur":52},{"n":107,"name":"الماعون","type":"مكية","ayahs":7,"dur":58},{"n":108,"name":"الكوثر","type":"مكية","ayahs":3,"dur":41},{"n":109,"name":"الكافرون","type":"مكية","ayahs":6,"dur":67},{"n":110,"name":"النصر","type":"مدنية","ayahs":3,"dur":50},{"n":111,"name":"المسد","type":"مكية","ayahs":5,"dur":58},{"n":112,"name":"الإخلاص","type":"مكية","ayahs":4,"dur":43},{"n":113,"name":"الفلق","type":"مدنية","ayahs":5,"dur":52},{"n":114,"name":"الناس","type":"مدنية","ayahs":6,"dur":62}];
+const DUR = {"murattal":[54,8263,4502,4684,4105,4199,4419,1566,3274,2327,2546,2379,1065,1331,971,2486,2056,2024,1185,1601,1529,1580,1229,1631,1167,1681,1425,1776,1252,1072,683,508,1710,1099,956,997,1223,952,1403,1534,1009,1121,1137,482,570,792,665,637,465,504,500,437,460,452,603,594,737,661,604,482,271,212,236,310,346,338,436,475,402,322,327,330,254,360,223,346,282,263,234,191,151,120,246,143,146,88,98,118,190,108,77,104,60,39,52,91,42,117,52,67,51,46,24,50,38,34,40,23,49,32,40,25,34,44],"muallim":[76,15954,8318,10122,7760,7781,8587,3529,6289,4895,5370,5339,2124,2062,1594,4080,3614,3815,2249,3219,3150,3340,2609,3397,2098,2976,2671,3228,2317,1915,1171,838,3080,2151,1998,1858,2341,1867,2742,2802,1941,1874,1900,851,1056,1349,1205,1307,879,804,860,733,821,889,1045,1235,1640,1419,1249,1031,626,488,639,705,885,778,1085,1020,871,711,704,875,629,736,486,763,623,641,574,449,338,269,630,375,384,218,246,304,458,255,197,242,134,85,120,216,94,303,125,144,122,104,52,106,80,72,94,44,94,67,77,44,66,72]};
+let mushaf = 'murattal';
+const AUDIO_ROOT = 'https://github.com/Sheikh-Elhosseny-Alazazy/sheikh-elhosseny-alazazy.github.io/releases/download/';   // change to a CDN/release URL when the audio is hosted elsewhere
+const BASES = {murattal: AUDIO_ROOT + 'murattal/', muallim: AUDIO_ROOT + 'muallim/'};
+const durOf = s => (DUR[mushaf] && DUR[mushaf][s.n-1]) || 0;
+document.documentElement.classList.add('js');
+const grid = document.getElementById('grid');
+const countEl = document.getElementById('count');
+const qEl = document.getElementById('q');
+const audio = new Audio();
+audio.preload = 'none';
+let current = -1;
+let filtered = SURAHS.slice();
+
+const AR = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+const ar = n => String(n).replace(/\d/g, d => AR[+d]);
+const fmt = s => {
+  if (!isFinite(s) || s < 0) s = 0;
+  s = Math.round(s);
+  const h = Math.floor(s/3600), m = Math.floor(s%3600/60), sec = s%60;
+  return (h ? h + ':' + String(m).padStart(2,'0') : m) + ':' + String(sec).padStart(2,'0');
+};
+const norm = t => t.replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim();
+
+function render(){
+  grid.innerHTML = '';
+  if (!filtered.length){
+    grid.innerHTML = '<div class="empty">لا توجد سورة بهذا الاسم.</div>';
+    countEl.textContent = '';
+    return;
+  }
+  const frag = document.createDocumentFragment();
+  filtered.forEach(s => {
+    const b = document.createElement('button');
+    b.className = 'surah' + (s.n === current ? ' playing' : '');
+    b.dataset.n = s.n;
+    b.setAttribute('aria-label', 'استمع إلى سورة ' + s.name);
+    b.innerHTML =
+      '<span class="num">' + ar(s.n) + '</span>' +
+      '<span class="info"><span class="nm">' + s.name + '</span>' +
+      '<span class="mt">' + s.type + '<i></i>' + ar(s.ayahs) + ' آية<i></i>' + fmt(durOf(s)) + '</span></span>' +
+      '<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>';
+    b.addEventListener('click', () => select(s.n));
+    frag.appendChild(b);
+  });
+  grid.appendChild(frag);
+  countEl.textContent = ar(filtered.length) + ' سورة';
+}
+
+function select(n, autoplay = true){
+  const s = SURAHS.find(x => x.n === n);
+  if (!s) return;
+  if (current === n && autoplay){
+    toggle();
+    return;
+  }
+  current = n;
+  audio.src = BASES[mushaf] + String(n).padStart(3,'0') + '.mp3';
+  document.getElementById('pTitle').innerHTML = 'سورة ' + s.name + ' <small>' + (mushaf === 'muallim' ? 'المصحف المعلّم' : 'المصحف المرتل') + ' · ' + s.type + ' · ' + ar(s.ayahs) + ' آية</small>';
+  document.getElementById('pTime').textContent = '0:00 / ' + fmt(durOf(s));
+  document.getElementById('pFill').style.width = '0%';
+  document.querySelectorAll('.surah').forEach(el => el.classList.toggle('playing', +el.dataset.n === n));
+  shareBtn.classList.add('on');
+  if ('mediaSession' in navigator){
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: 'سورة ' + s.name,
+      artist: 'الشيخ الحسيني العزازي',
+      album: 'المصحف المرتل — حفص عن عاصم'
+    });
+  }
+  if (autoplay) audio.play().catch(()=>{});
+}
+
+function toggle(){
+  if (!audio.src) { select(1); return; }
+  if (audio.paused) audio.play().catch(()=>{}); else audio.pause();
+}
+
+function step(dir){
+  const list = filtered.length ? filtered : SURAHS;
+  let idx = list.findIndex(s => s.n === current);
+  if (idx < 0) idx = 0;
+  idx = (idx + dir + list.length) % list.length;
+  select(list[idx].n);
+}
+
+const playBtn = document.getElementById('playBtn');
+const playIcon = document.getElementById('playIcon');
+const ICON_PLAY = '<path d="M8 5v14l11-7z"/>';
+const ICON_PAUSE = '<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>';
+
+playBtn.addEventListener('click', toggle);
+document.getElementById('prevBtn').addEventListener('click', () => step(-1));
+document.getElementById('nextBtn').addEventListener('click', () => step(1));
+
+audio.addEventListener('play', () => { playIcon.innerHTML = ICON_PAUSE; playBtn.setAttribute('aria-label','إيقاف مؤقت'); });
+audio.addEventListener('pause', () => { playIcon.innerHTML = ICON_PLAY; playBtn.setAttribute('aria-label','تشغيل'); });
+audio.addEventListener('timeupdate', () => {
+  const d = audio.duration || durOf(SURAHS.find(s=>s.n===current)||{n:0}) || 0;
+  const p = d ? (audio.currentTime / d * 100) : 0;
+  document.getElementById('pFill').style.width = p + '%';
+  document.getElementById('pKnob').style.left = p + '%';
+  document.getElementById('pTime').textContent = fmt(audio.currentTime) + ' / ' + fmt(d);
+  if ('mediaSession' in navigator && navigator.mediaSession.setPositionState && d) {
+    try { navigator.mediaSession.setPositionState({duration: d, position: audio.currentTime}); } catch(e){}
+  }
+});
+audio.addEventListener('ended', () => step(1));
+
+const pBar = document.getElementById('pBar');
+pBar.addEventListener('click', e => {
+  const r = pBar.getBoundingClientRect();
+  const ratio = (r.right - e.clientX) / r.width;
+  const d = audio.duration || 0;
+  if (d) audio.currentTime = Math.max(0, Math.min(1, ratio)) * d;
+});
+document.getElementById('vol').addEventListener('input', e => { audio.volume = +e.target.value; });
+
+qEl.addEventListener('input', () => {
+  const q = norm(qEl.value);
+  const f = document.querySelector('.chip.active').dataset.filter;
+  filtered = SURAHS.filter(s =>
+    (f === 'all' || s.type === f) &&
+    (!q || norm(s.name).includes(q) || norm('سورة ' + s.name).includes(q) || String(s.n) === q)
+  );
+  /* ---------- share ---------- */
+const shareBtn = document.getElementById('shareBtn');
+const toastEl = document.getElementById('toast');
+let toastTimer = null;
+function toast(msg){
+  toastEl.textContent = msg; toastEl.classList.add('show');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+}
+function surahLink(n){
+  const base = location.origin + location.pathname;
+  return base + '?s=' + n;
+}
+async function shareSurah(){
+  if (current < 0) return;
+  const s = SURAHS.find(x => x.n === current);
+  const url = surahLink(current);
+  const text = 'سورة ' + s.name + ' بصوت الشيخ الحسيني العزازي';
+  if (navigator.share){
+    try { await navigator.share({ title: text, text: text, url: url }); return; } catch(e){ if (e && e.name === 'AbortError') return; }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    toast('تم نسخ رابط السورة');
+  } catch(e){
+    const t = document.createElement('textarea');
+    t.value = url; document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); toast('تم نسخ رابط السورة'); }
+    catch(_){ toast('انسخ الرابط من شريط العنوان'); }
+    t.remove();
+  }
+}
+const sheet = document.getElementById('sheet');
+const sheetBack = document.getElementById('sheetBack');
+function openSheet(){
+  if (current < 0) return;
+  const s = SURAHS.find(x => x.n === current);
+  document.getElementById('sheetSub').textContent = 'سورة ' + s.name + ' — رابط الموقع';
+  sheet.classList.add('show'); sheetBack.classList.add('show');
+}
+function closeSheet(){ sheet.classList.remove('show'); sheetBack.classList.remove('show'); }
+shareBtn.addEventListener('click', openSheet);
+document.getElementById('sheetClose').addEventListener('click', closeSheet);
+sheetBack.addEventListener('click', closeSheet);
+
+function legacyCopy(url){
+  const t = document.createElement('textarea');
+  t.value = url; t.style.position='fixed'; t.style.opacity='0';
+  document.body.appendChild(t); t.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+  t.remove();
+  return ok;
+}
+function copyLink(){
+  const url = surahLink(current);
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(url).then(() => true).catch(() => legacyCopy(url));
+  }
+  return Promise.resolve(legacyCopy(url));
+}
+
+document.querySelectorAll('.share-item').forEach(btn => btn.addEventListener('click', async () => {
+  if (current < 0) return;
+  const s = SURAHS.find(x => x.n === current);
+  const url = surahLink(current);
+  const text = 'سورة ' + s.name + ' بصوت الشيخ الحسيني العزازي';
+  const kind = btn.dataset.share;
+  if (kind === 'whatsapp'){
+    window.open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener');
+    closeSheet();
+  } else if (kind === 'facebook'){
+    window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url), '_blank', 'noopener');
+    closeSheet();
+  } else if (kind === 'youtube'){
+    await copyLink();
+    closeSheet(); toast('تم نسخ الرابط — الصقه في تعليق أو منشور يوتيوب');
+  } else {
+    await copyLink();
+    closeSheet(); toast('تم نسخ رابط السورة');
+  }
+}));
+
+render();
+});
+document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
+  document.querySelectorAll('.chip').forEach(x => x.classList.remove('active'));
+  c.classList.add('active');
+  qEl.dispatchEvent(new Event('input'));
+}));
+
+const hdr = document.getElementById('hdr');
+addEventListener('scroll', () => hdr.classList.toggle('solid', scrollY > 30), {passive:true});
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+setTimeout(() => document.querySelectorAll('.reveal').forEach(el => el.classList.add('in')), 1400);
+
+render();
+
+document.querySelectorAll('.mtab').forEach(t => t.addEventListener('click', () => {
+  if (t.dataset.m === mushaf) return;
+  mushaf = t.dataset.m;
+  document.querySelectorAll('.mtab').forEach(x => x.classList.toggle('active', x === t));
+  document.getElementById('mnote').textContent = mushaf === 'muallim'
+    ? 'تلاوة تعليمية بترديد الآيات لتعليم الحفظ والنطق الصحيح — ١١٤ سورة.'
+    : 'تلاوة مرتّلة كاملة برواية حفص عن عاصم — ١١٤ سورة.';
+  const wasPlaying = !audio.paused;
+  const n = current;
+  current = -1;
+  render();
+  if (n > 0) select(n, wasPlaying);
+}));
+
+// deep link: ?s=18 opens that surah ready to play
+(function(){
+  const m = location.search.match(/[?&]s=(\d{1,3})/);
+  if (!m) return;
+  const n = +m[1];
+  if (SURAHS.some(x => x.n === n)) {
+    const card = document.querySelector('.surah[data-n="' + n + '"]');
+    if (card) card.scrollIntoView({block:'center'});
+    select(n, false);
+  }
+})();
+</script>
+</body>
+</html>
