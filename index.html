@@ -291,6 +291,10 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
 .foot-links{display:flex;gap:22px}
 .foot-links a:hover{color:var(--gold-soft)}
 .foot-dev{text-align:center;font-size:13px;opacity:.75;margin-top:10px}
+.foot-visits{display:flex;align-items:center;gap:8px;justify-content:center;font-size:13px;opacity:.8;margin-top:8px;color:rgba(250,246,236,.6)}
+.foot-visits[hidden]{display:none}
+.foot-visits svg{opacity:.7;flex:none}
+.foot-visits b{color:var(--gold-soft);font-weight:600;font-variant-numeric:tabular-nums}
 
 /* ---------- player ---------- */
 .player{
@@ -681,6 +685,10 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
     </div>
     <div>© ٢٠٢٦ — جميع التسجيلات بصوت الشيخ الحسيني العزازي. جميع الحقوق محفوظة.</div>
     <div class="foot-dev">تطوير فارس الحسيني العزازي</div>
+    <div class="foot-visits" id="visitBox" hidden>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+      <span>عدد الزيارات <b id="visitCount">—</b></span>
+    </div>
   </div>
 </footer>
 
@@ -983,6 +991,27 @@ document.querySelectorAll('.mtab').forEach(t => t.addEventListener('click', () =
   render();
   if (n > 0) select(n, wasPlaying);
 }));
+
+// عداد الزيارات
+(function(){
+  const box = document.getElementById('visitBox');
+  const out = document.getElementById('visitCount');
+  if (!box || !out) return;
+  const base = 'https://abacus.jasoncameron.dev';
+  const ns = 'sheikh-elhosseny-alazazy';
+  const ar = n => String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+  fetch(base + '/hit/' + ns + '/site-visits', {cache:'no-store'})
+    .then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(j => {
+      if (!j || typeof j.value !== 'number') throw new Error('bad');
+      out.textContent = ar(j.value);
+      box.hidden = false;
+    })
+    .catch(() => { box.hidden = true; });
+  const d = new Date();
+  const day = 'd-' + d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+  fetch(base + '/hit/' + ns + '/' + day, {cache:'no-store'}).catch(() => {});
+})();
 
 // deep link: ?s=18 opens that surah ready to play
 (function(){
