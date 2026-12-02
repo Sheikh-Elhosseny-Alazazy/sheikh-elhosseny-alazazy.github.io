@@ -325,7 +325,10 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
   position:absolute;top:50%;right:0;width:12px;height:12px;border-radius:50%;background:#fff;
   transform:translate(50%,-50%);box-shadow:0 0 0 4px rgba(201,162,39,.28);opacity:0;transition:opacity .2s
 }
-.p-bar:hover .p-knob{opacity:1}
+.p-bar{touch-action:none;-webkit-user-select:none;user-select:none}
+.p-bar::before{content:'';position:absolute;left:0;right:0;top:-14px;bottom:-14px}
+.p-knob{opacity:1!important;width:16px!important;height:16px!important;transition:none!important}
+.p-bar.drag .p-knob{box-shadow:0 0 0 7px rgba(201,162,39,.35)}
 .p-extra{display:flex;align-items:center;gap:10px}
 .vol{display:flex;align-items:center;gap:8px}
 .vol input{
@@ -855,9 +858,9 @@ audio.addEventListener('pause', () => { playIcon.innerHTML = ICON_PLAY; playBtn.
 audio.addEventListener('timeupdate', () => {
   const d = audio.duration || durOf(SURAHS.find(s=>s.n===current)||{n:0}) || 0;
   const p = d ? (audio.currentTime / d * 100) : 0;
-  document.getElementById('pFill').style.width = p + '%';
-  document.getElementById('pKnob').style.left = p + '%';
-  document.getElementById('pTime').textContent = fmt(audio.currentTime) + ' / ' + fmt(d);
+  if (!seeking) document.getElementById('pFill').style.width = p + '%';
+  if (!seeking) { document.getElementById('pKnob').style.right = p + '%'; document.getElementById('pKnob').style.left = 'auto'; }
+  if (!seeking) document.getElementById('pTime').textContent = fmt(audio.currentTime) + ' / ' + fmt(d);
   if ('mediaSession' in navigator && navigator.mediaSession.setPositionState && d) {
     try { navigator.mediaSession.setPositionState({duration: d, position: audio.currentTime}); } catch(e){}
   }
@@ -865,12 +868,32 @@ audio.addEventListener('timeupdate', () => {
 audio.addEventListener('ended', () => step(1));
 
 const pBar = document.getElementById('pBar');
-pBar.addEventListener('click', e => {
+let seeking = false;
+function seekRatio(e){
   const r = pBar.getBoundingClientRect();
-  const ratio = (r.right - e.clientX) / r.width;
-  const d = audio.duration || 0;
-  if (d) audio.currentTime = Math.max(0, Math.min(1, ratio)) * d;
+  return Math.max(0, Math.min(1, (r.right - e.clientX) / r.width));
+}
+function showSeek(ratio){
+  const d = audio.duration || durOf(SURAHS.find(s=>s.n===current)||{n:0}) || 0;
+  document.getElementById('pFill').style.width = (ratio*100) + '%';
+  const k = document.getElementById('pKnob'); k.style.right = (ratio*100) + '%'; k.style.left = 'auto';
+  if (d) document.getElementById('pTime').textContent = fmt(ratio*d) + ' / ' + fmt(d);
+}
+pBar.addEventListener('pointerdown', e => {
+  seeking = true; pBar.classList.add('drag');
+  try { pBar.setPointerCapture(e.pointerId); } catch(_){}
+  showSeek(seekRatio(e)); e.preventDefault();
 });
+pBar.addEventListener('pointermove', e => { if (seeking) showSeek(seekRatio(e)); });
+function endSeek(e){
+  if (!seeking) return;
+  const ratio = seekRatio(e);
+  seeking = false; pBar.classList.remove('drag');
+  const d = audio.duration || 0;
+  if (d) audio.currentTime = ratio * d;
+}
+pBar.addEventListener('pointerup', endSeek);
+pBar.addEventListener('pointercancel', () => { seeking = false; pBar.classList.remove('drag'); });
 document.getElementById('vol').addEventListener('input', e => { audio.volume = +e.target.value; });
 
 qEl.addEventListener('input', () => {
