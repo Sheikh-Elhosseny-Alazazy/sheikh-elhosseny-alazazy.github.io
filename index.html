@@ -235,7 +235,7 @@ section{position:relative}
 .more-btn{display:flex;align-items:center;justify-content:center;gap:8px;margin:22px auto 0;padding:10px 22px;border-radius:999px;border:1px solid rgba(201,162,39,.55);background:var(--green-900);color:var(--gold-soft);font:inherit;font-size:15px;cursor:pointer}
 .more-btn svg{transition:transform .3s}
 .more-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
-.more[hidden]{display:none}
+.more[hidden],.more-btn[hidden]{display:none}
 .more{margin-top:28px}
 .clamp{max-height:560px;overflow:hidden;position:relative}
 .clamp.open{max-height:none;overflow:visible}
@@ -584,8 +584,8 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
         <span class="count" id="count"></span>
       </div>
 
-      <div class="clamp" id="gridclamp"><div class="grid" id="grid"></div></div>
-      <button type="button" class="more-btn" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg><span data-more="عرض كل السور">عرض كل السور</span></button>
+      <div class="grid" id="grid"></div>
+      <button type="button" class="more-btn" id="gridMore" hidden aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg><span data-more="عرض كل السور">عرض كل السور</span></button>
     </div>
   </section>
 
@@ -809,6 +809,8 @@ const fmt = s => {
 };
 const norm = t => t.replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim();
 
+let stage = 0;
+const STEPS = [15, 45, Infinity];
 function render(){
   grid.innerHTML = '';
   if (!filtered.length){
@@ -817,7 +819,9 @@ function render(){
     return;
   }
   const frag = document.createDocumentFragment();
-  filtered.forEach(s => {
+  const qv = (document.getElementById('q')||{}).value;
+  const limit = qv ? Infinity : STEPS[stage];
+  filtered.slice(0, limit).forEach(s => {
     const b = document.createElement('button');
     b.className = 'surah' + (s.n === current ? ' playing' : '');
     b.dataset.n = s.n;
@@ -832,7 +836,28 @@ function render(){
   });
   grid.appendChild(frag);
   countEl.textContent = ar(filtered.length) + ' سورة';
+  const mb = document.getElementById('gridMore');
+  if (mb){
+    const total = filtered.length;
+    const shown = Math.min(total, limit);
+    if (qv || total <= STEPS[0]) mb.hidden = true;
+    else {
+      mb.hidden = false;
+      const all = shown >= total;
+      mb.setAttribute('aria-expanded', all);
+      mb.querySelector('span').textContent = all ? 'إخفاء' : (STEPS[stage+1] >= total ? 'عرض الباقي' : 'عرض المزيد');
+    }
+  }
 }
+(function(){
+  const mb = document.getElementById('gridMore');
+  if (!mb) return;
+  mb.addEventListener('click', () => {
+    const total = filtered.length;
+    if (STEPS[stage] >= total) stage = 0; else stage++;
+    render();
+  });
+})();
 
 function select(n, autoplay = true){
   const s = SURAHS.find(x => x.n === n);
@@ -1037,7 +1062,7 @@ document.querySelectorAll('.mtab').forEach(t => t.addEventListener('click', () =
   SURAHS = isJuz() ? JUZ : SURAHS_ALL;
   document.querySelector('.filters').style.display = isJuz() ? 'none' : '';
   document.querySelectorAll('.chip').forEach(x => x.classList.toggle('active', x.dataset.filter === 'all'));
-  qEl.value = '';
+  qEl.value = ''; stage = 0;
   filtered = SURAHS.slice();
   document.querySelectorAll('.mtab').forEach(x => x.classList.toggle('active', x === t));
   document.getElementById('mnote').textContent = isJuz()
@@ -1088,7 +1113,7 @@ document.querySelectorAll('.mtab').forEach(t => t.addEventListener('click', () =
 })();
 </script>
 <script>
-document.querySelectorAll('.more-btn').forEach(function(b){
+document.querySelectorAll('.more-btn:not(#gridMore)').forEach(function(b){
   var t=b.querySelector('span'),lbl=t.textContent,tgt=b.previousElementSibling;
   if(!tgt)return;
   b.addEventListener('click',function(){
@@ -1098,8 +1123,6 @@ document.querySelectorAll('.more-btn').forEach(function(b){
     t.textContent=open?'إخفاء':lbl;
   });
 });
-var q=document.getElementById('q');
-if(q)q.addEventListener('input',function(){var c=document.getElementById('gridclamp');if(q.value&&c){c.classList.add('open');var bb=c.nextElementSibling;if(bb){bb.setAttribute('aria-expanded','true');bb.querySelector('span').textContent='إخفاء';}}});
 </script>
 </body>
 </html>
