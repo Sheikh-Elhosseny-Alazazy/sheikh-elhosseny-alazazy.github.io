@@ -555,6 +555,7 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
       <div class="mushaf-tabs reveal">
         <button class="mtab active" data-m="murattal">المصحف المرتل<span>١١٤ سورة · ٢٨ ساعة</span></button>
         <button class="mtab" data-m="muallim">المصحف المعلّم<span>١١٤ سورة · ٥٥ ساعة</span></button>
+        <button class="mtab" data-m="juz">المرتل (أجزاء)<span>٣٠ جزءًا</span></button>
       </div>
       <p class="mushaf-note" id="mnote">تلاوة مرتّلة كاملة برواية حفص عن عاصم.</p>
 
@@ -757,12 +758,16 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
 <div class="toast" id="toast"></div>
 
 <script>
-const SURAHS = [{"n":1,"name":"الفاتحة","type":"مكية","ayahs":7,"dur":72},{"n":2,"name":"البقرة","type":"مدنية","ayahs":286,"dur":8281},{"n":3,"name":"آل عمران","type":"مدنية","ayahs":200,"dur":4520},{"n":4,"name":"النساء","type":"مدنية","ayahs":176,"dur":4702},{"n":5,"name":"المائدة","type":"مدنية","ayahs":120,"dur":4123},{"n":6,"name":"الأنعام","type":"مكية","ayahs":165,"dur":4217},{"n":7,"name":"الأعراف","type":"مكية","ayahs":206,"dur":4437},{"n":8,"name":"الأنفال","type":"مدنية","ayahs":75,"dur":1584},{"n":9,"name":"التوبة","type":"مدنية","ayahs":129,"dur":3292},{"n":10,"name":"يونس","type":"مكية","ayahs":109,"dur":2344},{"n":11,"name":"هود","type":"مكية","ayahs":123,"dur":2564},{"n":12,"name":"يوسف","type":"مكية","ayahs":111,"dur":2397},{"n":13,"name":"الرعد","type":"مدنية","ayahs":43,"dur":1083},{"n":14,"name":"ابراهيم","type":"مكية","ayahs":52,"dur":1349},{"n":15,"name":"الحجر","type":"مكية","ayahs":99,"dur":989},{"n":16,"name":"النحل","type":"مكية","ayahs":128,"dur":2504},{"n":17,"name":"الإسراء","type":"مكية","ayahs":111,"dur":2074},{"n":18,"name":"الكهف","type":"مكية","ayahs":110,"dur":2042},{"n":19,"name":"مريم","type":"مكية","ayahs":98,"dur":1203},{"n":20,"name":"طه","type":"مكية","ayahs":135,"dur":1619},{"n":21,"name":"الأنبياء","type":"مكية","ayahs":112,"dur":1547},{"n":22,"name":"الحج","type":"مدنية","ayahs":78,"dur":1598},{"n":23,"name":"المؤمنون","type":"مكية","ayahs":118,"dur":1247},{"n":24,"name":"النور","type":"مدنية","ayahs":64,"dur":1648},{"n":25,"name":"الفرقان","type":"مكية","ayahs":77,"dur":1184},{"n":26,"name":"الشعراء","type":"مكية","ayahs":227,"dur":1699},{"n":27,"name":"النمل","type":"مكية","ayahs":93,"dur":1442},{"n":28,"name":"القصص","type":"مكية","ayahs":88,"dur":1794},{"n":29,"name":"العنكبوت","type":"مكية","ayahs":69,"dur":1269},{"n":30,"name":"الروم","type":"مكية","ayahs":60,"dur":1090},{"n":31,"name":"لقمان","type":"مكية","ayahs":34,"dur":700},{"n":32,"name":"السجدة","type":"مكية","ayahs":30,"dur":526},{"n":33,"name":"الأحزاب","type":"مدنية","ayahs":73,"dur":1728},{"n":34,"name":"سبأ","type":"مكية","ayahs":54,"dur":1117},{"n":35,"name":"فاطر","type":"مكية","ayahs":45,"dur":974},{"n":36,"name":"يس","type":"مكية","ayahs":83,"dur":1015},{"n":37,"name":"الصافات","type":"مكية","ayahs":182,"dur":1241},{"n":38,"name":"ص","type":"مكية","ayahs":88,"dur":969},{"n":39,"name":"الزمر","type":"مكية","ayahs":75,"dur":1421},{"n":40,"name":"غافر","type":"مكية","ayahs":85,"dur":1551},{"n":41,"name":"فصلت","type":"مكية","ayahs":54,"dur":1027},{"n":42,"name":"الشورى","type":"مكية","ayahs":53,"dur":1139},{"n":43,"name":"الزخرف","type":"مكية","ayahs":89,"dur":1155},{"n":44,"name":"الدخان","type":"مكية","ayahs":59,"dur":499},{"n":45,"name":"الجاثية","type":"مكية","ayahs":37,"dur":588},{"n":46,"name":"الأحقاف","type":"مكية","ayahs":35,"dur":810},{"n":47,"name":"محمد","type":"مدنية","ayahs":38,"dur":682},{"n":48,"name":"الفتح","type":"مدنية","ayahs":29,"dur":654},{"n":49,"name":"الحجرات","type":"مدنية","ayahs":18,"dur":483},{"n":50,"name":"ق","type":"مكية","ayahs":45,"dur":521},{"n":51,"name":"الذاريات","type":"مكية","ayahs":60,"dur":518},{"n":52,"name":"الطور","type":"مكية","ayahs":49,"dur":455},{"n":53,"name":"النجم","type":"مكية","ayahs":62,"dur":477},{"n":54,"name":"القمر","type":"مكية","ayahs":55,"dur":470},{"n":55,"name":"الرحمن","type":"مدنية","ayahs":78,"dur":620},{"n":56,"name":"الواقعة","type":"مكية","ayahs":96,"dur":612},{"n":57,"name":"الحديد","type":"مدنية","ayahs":29,"dur":754},{"n":58,"name":"المجادلة","type":"مدنية","ayahs":22,"dur":679},{"n":59,"name":"الحشر","type":"مدنية","ayahs":24,"dur":622},{"n":60,"name":"الممتحنة","type":"مدنية","ayahs":13,"dur":500},{"n":61,"name":"الصف","type":"مدنية","ayahs":14,"dur":289},{"n":62,"name":"الجمعة","type":"مدنية","ayahs":11,"dur":230},{"n":63,"name":"المنافقون","type":"مدنية","ayahs":11,"dur":254},{"n":64,"name":"التغابن","type":"مدنية","ayahs":18,"dur":328},{"n":65,"name":"الطلاق","type":"مدنية","ayahs":12,"dur":364},{"n":66,"name":"التحريم","type":"مدنية","ayahs":12,"dur":356},{"n":67,"name":"الملك","type":"مكية","ayahs":30,"dur":454},{"n":68,"name":"القلم","type":"مكية","ayahs":52,"dur":492},{"n":69,"name":"الحاقة","type":"مكية","ayahs":52,"dur":420},{"n":70,"name":"المعارج","type":"مكية","ayahs":44,"dur":340},{"n":71,"name":"نوح","type":"مكية","ayahs":28,"dur":344},{"n":72,"name":"الجن","type":"مكية","ayahs":28,"dur":348},{"n":73,"name":"المزمل","type":"مكية","ayahs":20,"dur":272},{"n":74,"name":"المدثر","type":"مكية","ayahs":56,"dur":378},{"n":75,"name":"القيامة","type":"مكية","ayahs":40,"dur":240},{"n":76,"name":"الإنسان","type":"مدنية","ayahs":31,"dur":364},{"n":77,"name":"المرسلات","type":"مكية","ayahs":50,"dur":300},{"n":78,"name":"النبأ","type":"مكية","ayahs":40,"dur":281},{"n":79,"name":"النازعات","type":"مكية","ayahs":46,"dur":252},{"n":80,"name":"عبس","type":"مكية","ayahs":42,"dur":209},{"n":81,"name":"التكوير","type":"مكية","ayahs":29,"dur":169},{"n":82,"name":"الإنفطار","type":"مكية","ayahs":19,"dur":137},{"n":83,"name":"المطففين","type":"مكية","ayahs":36,"dur":264},{"n":84,"name":"الانشقاق","type":"مكية","ayahs":25,"dur":161},{"n":85,"name":"البروج","type":"مكية","ayahs":22,"dur":164},{"n":86,"name":"الطارق","type":"مكية","ayahs":17,"dur":106},{"n":87,"name":"الأعلى","type":"مكية","ayahs":19,"dur":116},{"n":88,"name":"الغاشية","type":"مكية","ayahs":26,"dur":136},{"n":89,"name":"الفجر","type":"مكية","ayahs":30,"dur":207},{"n":90,"name":"البلد","type":"مكية","ayahs":20,"dur":126},{"n":91,"name":"الشمس","type":"مكية","ayahs":15,"dur":95},{"n":92,"name":"الليل","type":"مكية","ayahs":21,"dur":122},{"n":93,"name":"الضحى","type":"مكية","ayahs":11,"dur":78},{"n":94,"name":"الشرح","type":"مكية","ayahs":8,"dur":57},{"n":95,"name":"التين","type":"مكية","ayahs":8,"dur":69},{"n":96,"name":"العلق","type":"مكية","ayahs":19,"dur":109},{"n":97,"name":"القدر","type":"مكية","ayahs":5,"dur":60},{"n":98,"name":"البينة","type":"مدنية","ayahs":8,"dur":134},{"n":99,"name":"الزلزلة","type":"مدنية","ayahs":8,"dur":70},{"n":100,"name":"العاديات","type":"مكية","ayahs":11,"dur":85},{"n":101,"name":"القارعة","type":"مكية","ayahs":11,"dur":68},{"n":102,"name":"التكاثر","type":"مكية","ayahs":8,"dur":64},{"n":103,"name":"العصر","type":"مكية","ayahs":3,"dur":42},{"n":104,"name":"الهمزة","type":"مكية","ayahs":9,"dur":68},{"n":105,"name":"الفيل","type":"مكية","ayahs":5,"dur":56},{"n":106,"name":"قريش","type":"مكية","ayahs":4,"dur":52},{"n":107,"name":"الماعون","type":"مكية","ayahs":7,"dur":58},{"n":108,"name":"الكوثر","type":"مكية","ayahs":3,"dur":41},{"n":109,"name":"الكافرون","type":"مكية","ayahs":6,"dur":67},{"n":110,"name":"النصر","type":"مدنية","ayahs":3,"dur":50},{"n":111,"name":"المسد","type":"مكية","ayahs":5,"dur":58},{"n":112,"name":"الإخلاص","type":"مكية","ayahs":4,"dur":43},{"n":113,"name":"الفلق","type":"مدنية","ayahs":5,"dur":52},{"n":114,"name":"الناس","type":"مدنية","ayahs":6,"dur":62}];
+const SURAHS_ALL = [{"n":1,"name":"الفاتحة","type":"مكية","ayahs":7,"dur":72},{"n":2,"name":"البقرة","type":"مدنية","ayahs":286,"dur":8281},{"n":3,"name":"آل عمران","type":"مدنية","ayahs":200,"dur":4520},{"n":4,"name":"النساء","type":"مدنية","ayahs":176,"dur":4702},{"n":5,"name":"المائدة","type":"مدنية","ayahs":120,"dur":4123},{"n":6,"name":"الأنعام","type":"مكية","ayahs":165,"dur":4217},{"n":7,"name":"الأعراف","type":"مكية","ayahs":206,"dur":4437},{"n":8,"name":"الأنفال","type":"مدنية","ayahs":75,"dur":1584},{"n":9,"name":"التوبة","type":"مدنية","ayahs":129,"dur":3292},{"n":10,"name":"يونس","type":"مكية","ayahs":109,"dur":2344},{"n":11,"name":"هود","type":"مكية","ayahs":123,"dur":2564},{"n":12,"name":"يوسف","type":"مكية","ayahs":111,"dur":2397},{"n":13,"name":"الرعد","type":"مدنية","ayahs":43,"dur":1083},{"n":14,"name":"ابراهيم","type":"مكية","ayahs":52,"dur":1349},{"n":15,"name":"الحجر","type":"مكية","ayahs":99,"dur":989},{"n":16,"name":"النحل","type":"مكية","ayahs":128,"dur":2504},{"n":17,"name":"الإسراء","type":"مكية","ayahs":111,"dur":2074},{"n":18,"name":"الكهف","type":"مكية","ayahs":110,"dur":2042},{"n":19,"name":"مريم","type":"مكية","ayahs":98,"dur":1203},{"n":20,"name":"طه","type":"مكية","ayahs":135,"dur":1619},{"n":21,"name":"الأنبياء","type":"مكية","ayahs":112,"dur":1547},{"n":22,"name":"الحج","type":"مدنية","ayahs":78,"dur":1598},{"n":23,"name":"المؤمنون","type":"مكية","ayahs":118,"dur":1247},{"n":24,"name":"النور","type":"مدنية","ayahs":64,"dur":1648},{"n":25,"name":"الفرقان","type":"مكية","ayahs":77,"dur":1184},{"n":26,"name":"الشعراء","type":"مكية","ayahs":227,"dur":1699},{"n":27,"name":"النمل","type":"مكية","ayahs":93,"dur":1442},{"n":28,"name":"القصص","type":"مكية","ayahs":88,"dur":1794},{"n":29,"name":"العنكبوت","type":"مكية","ayahs":69,"dur":1269},{"n":30,"name":"الروم","type":"مكية","ayahs":60,"dur":1090},{"n":31,"name":"لقمان","type":"مكية","ayahs":34,"dur":700},{"n":32,"name":"السجدة","type":"مكية","ayahs":30,"dur":526},{"n":33,"name":"الأحزاب","type":"مدنية","ayahs":73,"dur":1728},{"n":34,"name":"سبأ","type":"مكية","ayahs":54,"dur":1117},{"n":35,"name":"فاطر","type":"مكية","ayahs":45,"dur":974},{"n":36,"name":"يس","type":"مكية","ayahs":83,"dur":1015},{"n":37,"name":"الصافات","type":"مكية","ayahs":182,"dur":1241},{"n":38,"name":"ص","type":"مكية","ayahs":88,"dur":969},{"n":39,"name":"الزمر","type":"مكية","ayahs":75,"dur":1421},{"n":40,"name":"غافر","type":"مكية","ayahs":85,"dur":1551},{"n":41,"name":"فصلت","type":"مكية","ayahs":54,"dur":1027},{"n":42,"name":"الشورى","type":"مكية","ayahs":53,"dur":1139},{"n":43,"name":"الزخرف","type":"مكية","ayahs":89,"dur":1155},{"n":44,"name":"الدخان","type":"مكية","ayahs":59,"dur":499},{"n":45,"name":"الجاثية","type":"مكية","ayahs":37,"dur":588},{"n":46,"name":"الأحقاف","type":"مكية","ayahs":35,"dur":810},{"n":47,"name":"محمد","type":"مدنية","ayahs":38,"dur":682},{"n":48,"name":"الفتح","type":"مدنية","ayahs":29,"dur":654},{"n":49,"name":"الحجرات","type":"مدنية","ayahs":18,"dur":483},{"n":50,"name":"ق","type":"مكية","ayahs":45,"dur":521},{"n":51,"name":"الذاريات","type":"مكية","ayahs":60,"dur":518},{"n":52,"name":"الطور","type":"مكية","ayahs":49,"dur":455},{"n":53,"name":"النجم","type":"مكية","ayahs":62,"dur":477},{"n":54,"name":"القمر","type":"مكية","ayahs":55,"dur":470},{"n":55,"name":"الرحمن","type":"مدنية","ayahs":78,"dur":620},{"n":56,"name":"الواقعة","type":"مكية","ayahs":96,"dur":612},{"n":57,"name":"الحديد","type":"مدنية","ayahs":29,"dur":754},{"n":58,"name":"المجادلة","type":"مدنية","ayahs":22,"dur":679},{"n":59,"name":"الحشر","type":"مدنية","ayahs":24,"dur":622},{"n":60,"name":"الممتحنة","type":"مدنية","ayahs":13,"dur":500},{"n":61,"name":"الصف","type":"مدنية","ayahs":14,"dur":289},{"n":62,"name":"الجمعة","type":"مدنية","ayahs":11,"dur":230},{"n":63,"name":"المنافقون","type":"مدنية","ayahs":11,"dur":254},{"n":64,"name":"التغابن","type":"مدنية","ayahs":18,"dur":328},{"n":65,"name":"الطلاق","type":"مدنية","ayahs":12,"dur":364},{"n":66,"name":"التحريم","type":"مدنية","ayahs":12,"dur":356},{"n":67,"name":"الملك","type":"مكية","ayahs":30,"dur":454},{"n":68,"name":"القلم","type":"مكية","ayahs":52,"dur":492},{"n":69,"name":"الحاقة","type":"مكية","ayahs":52,"dur":420},{"n":70,"name":"المعارج","type":"مكية","ayahs":44,"dur":340},{"n":71,"name":"نوح","type":"مكية","ayahs":28,"dur":344},{"n":72,"name":"الجن","type":"مكية","ayahs":28,"dur":348},{"n":73,"name":"المزمل","type":"مكية","ayahs":20,"dur":272},{"n":74,"name":"المدثر","type":"مكية","ayahs":56,"dur":378},{"n":75,"name":"القيامة","type":"مكية","ayahs":40,"dur":240},{"n":76,"name":"الإنسان","type":"مدنية","ayahs":31,"dur":364},{"n":77,"name":"المرسلات","type":"مكية","ayahs":50,"dur":300},{"n":78,"name":"النبأ","type":"مكية","ayahs":40,"dur":281},{"n":79,"name":"النازعات","type":"مكية","ayahs":46,"dur":252},{"n":80,"name":"عبس","type":"مكية","ayahs":42,"dur":209},{"n":81,"name":"التكوير","type":"مكية","ayahs":29,"dur":169},{"n":82,"name":"الإنفطار","type":"مكية","ayahs":19,"dur":137},{"n":83,"name":"المطففين","type":"مكية","ayahs":36,"dur":264},{"n":84,"name":"الانشقاق","type":"مكية","ayahs":25,"dur":161},{"n":85,"name":"البروج","type":"مكية","ayahs":22,"dur":164},{"n":86,"name":"الطارق","type":"مكية","ayahs":17,"dur":106},{"n":87,"name":"الأعلى","type":"مكية","ayahs":19,"dur":116},{"n":88,"name":"الغاشية","type":"مكية","ayahs":26,"dur":136},{"n":89,"name":"الفجر","type":"مكية","ayahs":30,"dur":207},{"n":90,"name":"البلد","type":"مكية","ayahs":20,"dur":126},{"n":91,"name":"الشمس","type":"مكية","ayahs":15,"dur":95},{"n":92,"name":"الليل","type":"مكية","ayahs":21,"dur":122},{"n":93,"name":"الضحى","type":"مكية","ayahs":11,"dur":78},{"n":94,"name":"الشرح","type":"مكية","ayahs":8,"dur":57},{"n":95,"name":"التين","type":"مكية","ayahs":8,"dur":69},{"n":96,"name":"العلق","type":"مكية","ayahs":19,"dur":109},{"n":97,"name":"القدر","type":"مكية","ayahs":5,"dur":60},{"n":98,"name":"البينة","type":"مدنية","ayahs":8,"dur":134},{"n":99,"name":"الزلزلة","type":"مدنية","ayahs":8,"dur":70},{"n":100,"name":"العاديات","type":"مكية","ayahs":11,"dur":85},{"n":101,"name":"القارعة","type":"مكية","ayahs":11,"dur":68},{"n":102,"name":"التكاثر","type":"مكية","ayahs":8,"dur":64},{"n":103,"name":"العصر","type":"مكية","ayahs":3,"dur":42},{"n":104,"name":"الهمزة","type":"مكية","ayahs":9,"dur":68},{"n":105,"name":"الفيل","type":"مكية","ayahs":5,"dur":56},{"n":106,"name":"قريش","type":"مكية","ayahs":4,"dur":52},{"n":107,"name":"الماعون","type":"مكية","ayahs":7,"dur":58},{"n":108,"name":"الكوثر","type":"مكية","ayahs":3,"dur":41},{"n":109,"name":"الكافرون","type":"مكية","ayahs":6,"dur":67},{"n":110,"name":"النصر","type":"مدنية","ayahs":3,"dur":50},{"n":111,"name":"المسد","type":"مكية","ayahs":5,"dur":58},{"n":112,"name":"الإخلاص","type":"مكية","ayahs":4,"dur":43},{"n":113,"name":"الفلق","type":"مدنية","ayahs":5,"dur":52},{"n":114,"name":"الناس","type":"مدنية","ayahs":6,"dur":62}];
 const DUR = {"murattal":[54,8263,4502,4684,4105,4199,4419,1566,3274,2327,2546,2379,1065,1331,971,2486,2056,2024,1185,1601,1529,1580,1229,1631,1167,1681,1425,1776,1252,1072,683,508,1710,1099,956,997,1223,952,1403,1534,1009,1121,1137,482,570,792,665,637,465,504,500,437,460,452,603,594,737,661,604,482,271,212,236,310,346,338,436,475,402,322,327,330,254,360,223,346,282,263,234,191,151,120,246,143,146,88,98,118,190,108,77,104,60,39,52,91,42,117,52,67,51,46,24,50,38,34,40,23,49,32,40,25,34,44],"muallim":[76,15954,8318,10122,7760,7781,8587,3529,6289,4895,5370,5339,2124,2062,1594,4080,3614,3815,2249,3219,3150,3340,2609,3397,2098,2976,2671,3228,2317,1915,1171,838,3080,2151,1998,1858,2341,1867,2742,2802,1941,1874,1900,851,1056,1349,1205,1307,879,804,860,733,821,889,1045,1235,1640,1419,1249,1031,626,488,639,705,885,778,1085,1020,871,711,704,875,629,736,486,763,623,641,574,449,338,269,630,375,384,218,246,304,458,255,197,242,134,85,120,216,94,303,125,144,122,104,52,106,80,72,94,44,94,67,77,44,66,72]};
+const JUZ = [{"n": 1, "name": "الجزء الأول", "type": "", "ayahs": 0, "dur": 3387}, {"n": 2, "name": "الجزء الثاني", "type": "", "ayahs": 0, "dur": 3473}, {"n": 3, "name": "الجزء الثالث", "type": "", "ayahs": 0, "dur": 3500}, {"n": 4, "name": "الجزء الرابع", "type": "", "ayahs": 0, "dur": 3262}, {"n": 5, "name": "الجزء الخامس", "type": "", "ayahs": 0, "dur": 3175}, {"n": 6, "name": "الجزء السادس", "type": "", "ayahs": 0, "dur": 3497}, {"n": 7, "name": "الجزء السابع", "type": "", "ayahs": 0, "dur": 3867}, {"n": 8, "name": "الجزء الثامن", "type": "", "ayahs": 0, "dur": 3537}, {"n": 9, "name": "الجزء التاسع", "type": "", "ayahs": 0, "dur": 3208}, {"n": 10, "name": "الجزء العاشر", "type": "", "ayahs": 0, "dur": 3167}, {"n": 11, "name": "الجزء الحادي عشر", "type": "", "ayahs": 0, "dur": 3315}, {"n": 12, "name": "الجزء الثاني عشر", "type": "", "ayahs": 0, "dur": 3618}, {"n": 13, "name": "الجزء الثالث عشر", "type": "", "ayahs": 0, "dur": 3559}, {"n": 14, "name": "الجزء الرابع عشر", "type": "", "ayahs": 0, "dur": 3444}, {"n": 15, "name": "الجزء الخامس عشر", "type": "", "ayahs": 0, "dur": 3511}, {"n": 16, "name": "الجزء السادس عشر", "type": "", "ayahs": 0, "dur": 3320}, {"n": 17, "name": "الجزء السابع عشر", "type": "", "ayahs": 0, "dur": 3089}, {"n": 18, "name": "الجزء الثامن عشر", "type": "", "ayahs": 0, "dur": 3234}, {"n": 19, "name": "الجزء التاسع عشر", "type": "", "ayahs": 0, "dur": 3282}, {"n": 20, "name": "الجزء العشرون", "type": "", "ayahs": 0, "dur": 3157}, {"n": 21, "name": "الجزء الحادي والعشرون", "type": "", "ayahs": 0, "dur": 3332}, {"n": 22, "name": "الجزء الثاني والعشرون", "type": "", "ayahs": 0, "dur": 3411}, {"n": 23, "name": "الجزء الثالث والعشرون", "type": "", "ayahs": 0, "dur": 3441}, {"n": 24, "name": "الجزء الرابع والعشرون", "type": "", "ayahs": 0, "dur": 3141}, {"n": 25, "name": "الجزء الخامس والعشرون", "type": "", "ayahs": 0, "dur": 3402}, {"n": 26, "name": "الجزء السادس والعشرون", "type": "", "ayahs": 0, "dur": 3319}, {"n": 27, "name": "الجزء السابع والعشرون", "type": "", "ayahs": 0, "dur": 3525}, {"n": 28, "name": "الجزء الثامن والعشرون", "type": "", "ayahs": 0, "dur": 3419}, {"n": 29, "name": "الجزء التاسع والعشرون", "type": "", "ayahs": 0, "dur": 3682}, {"n": 30, "name": "الجزء الثلاثون", "type": "", "ayahs": 0, "dur": 3127}];
+let SURAHS = SURAHS_ALL;
+const isJuz = () => mushaf === 'juz';
+const label = s => isJuz() ? s.name : 'سورة ' + s.name;
 let mushaf = 'murattal';
 const AUDIO_ROOT = 'https://github.com/Sheikh-Elhosseny-Alazazy/sheikh-elhosseny-alazazy.github.io/releases/download/';   // change to a CDN/release URL when the audio is hosted elsewhere
-const BASES = {murattal: AUDIO_ROOT + 'murattal/', muallim: AUDIO_ROOT + 'muallim/'};
-const durOf = s => (DUR[mushaf] && DUR[mushaf][s.n-1]) || 0;
+const BASES = {murattal: AUDIO_ROOT + 'murattal/', muallim: AUDIO_ROOT + 'muallim/', juz: AUDIO_ROOT + 'juz/'};
+const durOf = s => isJuz() ? (s.dur||0) : ((DUR[mushaf] && DUR[mushaf][s.n-1]) || 0);
 document.documentElement.classList.add('js');
 const grid = document.getElementById('grid');
 const countEl = document.getElementById('count');
@@ -794,11 +799,11 @@ function render(){
     const b = document.createElement('button');
     b.className = 'surah' + (s.n === current ? ' playing' : '');
     b.dataset.n = s.n;
-    b.setAttribute('aria-label', 'استمع إلى سورة ' + s.name);
+    b.setAttribute('aria-label', 'استمع إلى ' + label(s));
     b.innerHTML =
       '<span class="num">' + ar(s.n) + '</span>' +
       '<span class="info"><span class="nm">' + s.name + '</span>' +
-      '<span class="mt">' + s.type + '<i></i>' + ar(s.ayahs) + ' آية<i></i>' + fmt(durOf(s)) + '</span></span>' +
+      '<span class="mt">' + (isJuz() ? '' : s.type + '<i></i>' + ar(s.ayahs) + ' آية<i></i>') + fmt(durOf(s)) + '</span></span>' +
       '<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>';
     b.addEventListener('click', () => select(s.n));
     frag.appendChild(b);
@@ -815,15 +820,15 @@ function select(n, autoplay = true){
     return;
   }
   current = n;
-  audio.src = BASES[mushaf] + String(n).padStart(3,'0') + '.mp3';
-  document.getElementById('pTitle').innerHTML = 'سورة ' + s.name + ' <small>' + (mushaf === 'muallim' ? 'المصحف المعلّم' : 'المصحف المرتل') + ' · ' + s.type + ' · ' + ar(s.ayahs) + ' آية</small>';
+  audio.src = BASES[mushaf] + String(n).padStart(isJuz() ? 2 : 3,'0') + '.mp3';
+  document.getElementById('pTitle').innerHTML = isJuz() ? (s.name + ' <small>المصحف المرتل · أجزاء</small>') : ('سورة ' + s.name + ' <small>' + (mushaf === 'muallim' ? 'المصحف المعلّم' : 'المصحف المرتل') + ' · ' + s.type + ' · ' + ar(s.ayahs) + ' آية</small>');
   document.getElementById('pTime').textContent = '0:00 / ' + fmt(durOf(s));
   document.getElementById('pFill').style.width = '0%';
   document.querySelectorAll('.surah').forEach(el => el.classList.toggle('playing', +el.dataset.n === n));
   shareBtn.classList.add('on');
   if ('mediaSession' in navigator){
     navigator.mediaSession.metadata = new MediaMetadata({
-      title: 'سورة ' + s.name,
+      title: label(s),
       artist: 'الشيخ الحسيني العزازي',
       album: 'المصحف المرتل — حفص عن عاصم'
     });
@@ -915,13 +920,13 @@ function toast(msg){
 }
 function surahLink(n){
   const base = location.origin + location.pathname;
-  return base + '?s=' + n;
+  return base + (isJuz() ? '?j=' : '?s=') + n;
 }
 async function shareSurah(){
   if (current < 0) return;
   const s = SURAHS.find(x => x.n === current);
   const url = surahLink(current);
-  const text = 'سورة ' + s.name + ' بصوت الشيخ الحسيني العزازي';
+  const text = label(s) + ' بصوت الشيخ الحسيني العزازي';
   if (navigator.share){
     try { await navigator.share({ title: text, text: text, url: url }); return; } catch(e){ if (e && e.name === 'AbortError') return; }
   }
@@ -941,7 +946,7 @@ const sheetBack = document.getElementById('sheetBack');
 function openSheet(){
   if (current < 0) return;
   const s = SURAHS.find(x => x.n === current);
-  document.getElementById('sheetSub').textContent = 'سورة ' + s.name + ' — رابط الموقع';
+  document.getElementById('sheetSub').textContent = label(s) + ' — رابط الموقع';
   sheet.classList.add('show'); sheetBack.classList.add('show');
 }
 function closeSheet(){ sheet.classList.remove('show'); sheetBack.classList.remove('show'); }
@@ -970,7 +975,7 @@ document.querySelectorAll('.share-item').forEach(btn => btn.addEventListener('cl
   if (current < 0) return;
   const s = SURAHS.find(x => x.n === current);
   const url = surahLink(current);
-  const text = 'سورة ' + s.name + ' بصوت الشيخ الحسيني العزازي';
+  const text = label(s) + ' بصوت الشيخ الحسيني العزازي';
   const kind = btn.dataset.share;
   if (kind === 'whatsapp'){
     window.open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener');
@@ -1005,8 +1010,15 @@ render();
 document.querySelectorAll('.mtab').forEach(t => t.addEventListener('click', () => {
   if (t.dataset.m === mushaf) return;
   mushaf = t.dataset.m;
+  SURAHS = isJuz() ? JUZ : SURAHS_ALL;
+  document.querySelector('.filters').style.display = isJuz() ? 'none' : '';
+  document.querySelectorAll('.chip').forEach(x => x.classList.toggle('active', x.dataset.filter === 'all'));
+  qEl.value = '';
+  filtered = SURAHS.slice();
   document.querySelectorAll('.mtab').forEach(x => x.classList.toggle('active', x === t));
-  document.getElementById('mnote').textContent = mushaf === 'muallim'
+  document.getElementById('mnote').textContent = isJuz()
+    ? 'المصحف المرتل مقسّمًا إلى أجزاء — ٣٠ جزءًا.'
+    : mushaf === 'muallim'
     ? 'تلاوة تعليمية بترديد الآيات لتعليم الحفظ والنطق الصحيح — ١١٤ سورة.'
     : 'تلاوة مرتّلة كاملة برواية حفص عن عاصم — ١١٤ سورة.';
   const wasPlaying = !audio.paused;
@@ -1039,6 +1051,8 @@ document.querySelectorAll('.mtab').forEach(t => t.addEventListener('click', () =
 
 // deep link: ?s=18 opens that surah ready to play
 (function(){
+  const mj = location.search.match(/[?&]j=(\d{1,2})/);
+  if (mj && +mj[1] >= 1 && +mj[1] <= JUZ.length) { const jt = document.querySelector('.mtab[data-m="juz"]'); if (jt) { jt.click(); select(+mj[1], false); } return; }
   const m = location.search.match(/[?&]s=(\d{1,3})/);
   if (!m) return;
   const n = +m[1];
