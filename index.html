@@ -551,11 +551,9 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
 
       <div class="mushaf-tabs reveal">
         <button class="mtab active" data-m="murattal">المصحف المرتل<span>١١٤ سورة · ٢٨ ساعة</span></button>
-        <button class="mtab" data-m="juz">المرتل (أجزاء)<span>قائمة تشغيل · داخل الموقع</span></button>
         <button class="mtab" data-m="muallim">المصحف المعلّم<span>١١٤ سورة · ٥٥ ساعة</span></button>
       </div>
       <p class="mushaf-note" id="mnote">تلاوة مرتّلة كاملة برواية حفص عن عاصم.</p>
-      <div class="juz-panel" id="juzPanel" hidden style="max-width:900px;margin:0 auto 30px"><div id="juzBox" style="position:relative;padding-top:56.25%;border-radius:18px;overflow:hidden;background:#000;box-shadow:var(--shadow)"></div><p style="text-align:center;margin-top:14px;font-size:14px;color:var(--muted)">المقاطع من قائمة تشغيل على يوتيوب. <a href="https://www.youtube.com/playlist?list=PLUQR3kV3NjtA" target="_blank" rel="noopener" style="text-decoration:underline">فتح القائمة على يوتيوب</a></p></div>
 
       <div class="toolbar reveal">
         <div class="search">
@@ -982,8 +980,7 @@ setTimeout(() => document.querySelectorAll('.reveal').forEach(el => el.classList
 render();
 
 document.querySelectorAll('.mtab').forEach(t => t.addEventListener('click', () => {
-  if (t.dataset.m === 'juz') return;
-  if (t.dataset.m === mushaf && !window.juzOn) return;
+  if (t.dataset.m === mushaf) return;
   mushaf = t.dataset.m;
   document.querySelectorAll('.mtab').forEach(x => x.classList.toggle('active', x === t));
   document.getElementById('mnote').textContent = mushaf === 'muallim'
@@ -995,30 +992,6 @@ document.querySelectorAll('.mtab').forEach(t => t.addEventListener('click', () =
   render();
   if (n > 0) select(n, wasPlaying);
 }));
-
-(function(){
-  const panel=document.getElementById('juzPanel'),note=document.getElementById('mnote'),box=document.getElementById('juzBox');
-  if(!panel||!note||!box) return;
-  const player=document.getElementById('player');
-  let loaded=false;
-  document.querySelectorAll('.mtab').forEach(t=>t.addEventListener('click',()=>{
-    const on=t.dataset.m==='juz';
-    window.juzOn=on;
-    document.querySelectorAll('.mtab').forEach(x=>x.classList.toggle('active',x===t));
-    panel.hidden=!on;
-    let e=panel.nextElementSibling;
-    while(e){ if(on){ if(!e.dataset.juzHid){ e.dataset.juzHid='1'; e.style.display='none'; } } else if(e.dataset.juzHid){ delete e.dataset.juzHid; e.style.display=''; } e=e.nextElementSibling; }
-    if(on){
-      note.textContent='تلاوة مرتّلة مقسّمة إلى أجزاء، تُشغَّل داخل الموقع.';
-      try{ if(typeof audio!=='undefined') audio.pause(); }catch(_){}
-      if(player) player.style.display='none';
-      if(!loaded){ loaded=true; box.innerHTML='<iframe src="https://www.youtube.com/embed/videoseries?list=PLUQR3kV3NjtA" title="المصحف المرتل (أجزاء)" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'; }
-    } else {
-      if(player) player.style.display='';
-      box.querySelectorAll('iframe').forEach(f=>{ const s=f.src; f.src=s; });
-    }
-  }));
-})();
 
 // عداد الزيارات
 (function(){
