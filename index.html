@@ -230,6 +230,17 @@ section{position:relative}
 .surah.playing .nm{color:var(--green-950)}
 .empty{padding:40px;text-align:center;color:var(--muted);grid-column:1/-1}
 
+
+/* ---------- expandable parts ---------- */
+.more-btn{display:flex;align-items:center;justify-content:center;gap:8px;margin:22px auto 0;padding:10px 22px;border-radius:999px;border:1px solid rgba(201,162,39,.55);background:var(--green-900);color:var(--gold-soft);font:inherit;font-size:15px;cursor:pointer}
+.more-btn svg{transition:transform .3s}
+.more-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.more[hidden]{display:none}
+.more{margin-top:28px}
+.clamp{max-height:560px;overflow:hidden;position:relative}
+.clamp.open{max-height:none;overflow:visible}
+.clamp:not(.open)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,var(--clamp-bg,#fff));pointer-events:none}
+.mushaf .clamp{--clamp-bg:var(--cream,#faf6ec)}
 /* ---------- about ---------- */
 .about{background:#fff}
 .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
@@ -238,7 +249,7 @@ section{position:relative}
   border-radius:24px;overflow:hidden;border:1px solid rgba(201,162,39,.4);
   box-shadow:0 40px 70px -46px rgba(6,31,23,.75)
 }
-.about-photo img{aspect-ratio:4/4.6;object-fit:cover;object-position:50% 6%}
+.about-photo img{aspect-ratio:3/4;object-fit:cover;object-position:50% 4%}
 .about-photo .plate{
   position:absolute;bottom:-26px;left:-18px;background:var(--green-900);color:var(--cream);
   border-radius:16px;padding:16px 22px;border:1px solid rgba(201,162,39,.45);
@@ -573,7 +584,8 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
         <span class="count" id="count"></span>
       </div>
 
-      <div class="grid" id="grid"></div>
+      <div class="clamp" id="gridclamp"><div class="grid" id="grid"></div></div>
+      <button type="button" class="more-btn" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg><span data-more="عرض كل السور">عرض كل السور</span></button>
     </div>
   </section>
 
@@ -587,7 +599,7 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
         <span class="section-label">سيرة الشيخ</span>
         <h2>مسيرة في خدمة كتاب الله</h2>
         <p class="lead">ولد الشيخ الحسيني السيد علي عبد الغني العزازي في مصر عام ١٩٥٦. تلقّى القراءات على يد علماء الأزهر الشريف وحصل على الشهادات العالية في القراءات عام ١٩٨٦–١٩٨٧، ثم أجيز بالقراءات العشر من طريق الشاطبية والدرّة بالسند المتصل، وبقراءة حفص عن عاصم من طريق الشاطبية ومن طريق الطيبة. عمل مدرّسًا للقرآن الكريم والقراءات في الأزهر الشريف، وفي مدارس الحرس الوطني بالسعودية، وفي جامعة قطر، وسجّل المصحف المرتل والمصحف المعلّم ومراجعة عدد من المصاحف المطبوعة.</p>
-        <ul class="bio-list">
+        <div class="more" hidden><ul class="bio-list">
           <li><span class="mark">✦</span><span><b>الشهادات العالية في القراءات</b> — الأزهر الشريف، ١٩٨٦–١٩٨٧.</span></li>
           <li><span class="mark">✦</span><span><b>إجازة بالقراءات العشر</b> من طريق الشاطبية والدرّة، بالسند المتصل.</span></li>
           <li><span class="mark">✦</span><span><b>إجازة بقراءة حفص عن عاصم</b> من طريق الشاطبية (التوسط في المنفصل).</span></li>
@@ -595,7 +607,8 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
           <li><span class="mark">✦</span><span><b>تدريس القراءات</b> بالأزهر الشريف، وبجامعة قطر، وبمدارس الحرس الوطني بجدة.</span></li>
           <li><span class="mark">✦</span><span><b>تسجيل المصاحف</b> المرتل والمعلّم ومصحف برواية ورش عن نافع، وأحكام التلاوة.</span></li>
         </ul>
-        <div class="quote">﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾<span style="display:block;font-family:'Tajawal',sans-serif;font-size:13px;color:var(--muted);margin-top:6px">سورة المزمل — الآية ٤</span></div>
+        <div class="quote">﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾<span style="display:block;font-family:'Tajawal',sans-serif;font-size:13px;color:var(--muted);margin-top:6px">سورة المزمل — الآية ٤</span></div></div>
+        <button type="button" class="more-btn" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg><span data-more="المزيد عن الشيخ">المزيد عن الشيخ</span></button>
       </div>
     </div>
   </section>
@@ -620,7 +633,8 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
             <li>مدارس الحرس الوطني بالسعودية (١٩٩١–١٩٩٧).</li>
           </ul>
         </div>
-        <div class="cred-card reveal">
+        </div>
+      <div class="more" hidden><div class="cred-grid"><div class="cred-card reveal">
           <span class="kicker">الإمامة والخطابة</span>
           <h3>إمام وخطيب</h3>
           <ul>
@@ -650,7 +664,8 @@ footer{background:var(--green-950);color:rgba(250,246,236,.6);padding:44px 0 130
           <span>عبد الباري الثبيتي</span><span>أبو بكر الشاطري</span><span>هاني الرفاعي</span>
           <span>محمد صالح أبو زيد</span>
         </div>
-      </div>
+      </div></div>
+      <button type="button" class="more-btn" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg><span data-more="المزيد من الأعمال والمسيرة">المزيد من الأعمال والمسيرة</span></button>
     </div>
   </section>
 
@@ -1071,6 +1086,20 @@ document.querySelectorAll('.mtab').forEach(t => t.addEventListener('click', () =
     select(n, false);
   }
 })();
+</script>
+<script>
+document.querySelectorAll('.more-btn').forEach(function(b){
+  var t=b.querySelector('span'),lbl=t.textContent,tgt=b.previousElementSibling;
+  if(!tgt)return;
+  b.addEventListener('click',function(){
+    var open=b.getAttribute('aria-expanded')!=='true';
+    b.setAttribute('aria-expanded',open);
+    if(tgt.classList.contains('clamp'))tgt.classList.toggle('open',open);else tgt.hidden=!open;
+    t.textContent=open?'إخفاء':lbl;
+  });
+});
+var q=document.getElementById('q');
+if(q)q.addEventListener('input',function(){var c=document.getElementById('gridclamp');if(q.value&&c){c.classList.add('open');var bb=c.nextElementSibling;if(bb){bb.setAttribute('aria-expanded','true');bb.querySelector('span').textContent='إخفاء';}}});
 </script>
 </body>
 </html>
